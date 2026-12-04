@@ -46,7 +46,7 @@
     var(--hygiene-green)
   );--button-cta-color-hover:light-dark(#000, #001)}[inert],[inert] *{opacity:.5;pointer-events:none;cursor:default;-webkit-user-select:none;user-select:none}body{font-family:system-ui,-apple-system,sans-serif;line-height:1.6;margin:0;padding:0;background-color:var(--body-background);color:var(--text-color)}a{color:light-dark(var(--primary-blue-lowlight),var(--primary-blue-highlight));-webkit-text-decoration:none;text-decoration:none;&:hover{text-decoration-line:underline}}.container{max-width:1200px;margin:0 auto;padding:0 20px}.box-shadow,.box-shadow-hover{border:var(--box-shadow-border);box-shadow:var(--box-shadow);box-sizing:border-box}.box-shadow-hover:hover{box-shadow:var(--box-shadow-hover)}.input{background-color:var(--input-bg);border:1px solid var(--input-border);color:var(--text-color);border-radius:4px;font-size:1em;padding:10px}[hidden]:not([hidden=until-found]){display:none!important}
     #globals{--hygiene-green:#0000;--background-highlight-color:#0000;--text-highlight-color:#0000}.content-k3nm4l{display:contents;h1{font-size:2em;border-bottom:1px solid var(--hygiene-green)}h3{font-size:1em;font-weight:700;margin-top:0}label[for=filter-input]{display:block;margin-bottom:.5rem}#filter-input{width:100%;padding:.5rem;margin-bottom:1rem}.establishment{padding:1rem 0;display:block;position:relative;&.hidden{display:none}.details-link{display:block;position:absolute;inset:0;z-index:1;text-indent:-9999px;&:hover{display:flex;flex-direction:column-reverse;text-align:right;padding-right:1rem;padding-bottom:1rem}}&:has(a:hover){background-color:var(--background-highlight-color);color:var(--text-highlight-color);margin-left:-1rem;margin-right:-1rem;padding-left:1rem;padding-right:1rem;border-radius:9px}}.map-link{position:relative;z-index:2}hr{border:none;border-top:1px solid var(--hygiene-green);display:none}.establishment:not(.hidden)~hr:has(+.establishment:not(.hidden)){display:block}.component-address-bm1bdvu{display:contents;address{font-style:normal}}}
-    #globals{--header-background-color:#0000;--header-text-color:#0000;--header-rule-color:#0000}html{container-type:scroll-state;container-name:html}.component-header-h3ad34{--header-vertical-padding:1rem;display:contents;.site-header-wrapper{container-type:scroll-state;container-name:header;position:sticky;top:0;z-index:100;overflow-x:clip}.site-header{background-color:var(--header-background-color);padding:var(--header-vertical-padding) calc(50vw - 600px);border-bottom:1px solid var(--header-rule-color);position:relative;max-width:100dvw;box-sizing:border-box;@media(width<=1240px){max-width:100dvw;padding:var(--header-vertical-padding) 20px}translate:0 0;@container style(--motion: no-preference){transition:translate .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}&:has(:popover-open){translate:0 0!important}@container header scroll-state(stuck: top){-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 10px light-dark(#00000014,#0000004d)}@container html scroll-state(scrolled: block-end){&:not(:focus-within){translate:0 -100%}}@container html scroll-state(scrolled: block-start){&:not(:focus-within){translate:0 0}}}.navbar{display:flex;justify-content:space-between;align-items:center;position:relative}.logo{height:50px;width:250px;svg{.text{fill:var(--header-text-color)}}}.nav-links{box-sizing:border-box;list-style:none;display:flex;gap:1.5rem;margin:0;padding:0;background-color:var(--header-background-color);li{display:inline;a{-webkit-text-decoration:none;text-decoration:none;color:var(--header-text-color);font-weight:700;position:relative;&:before{content:"";position:absolute;width:100%;height:4px;border-radius:4px;background-color:var(--hygiene-green);bottom:-3px;left:0;transform-origin:right;transform:scaleX(0);@container style(--motion: no-preference){transition:transform .2s ease-in-out}}&:focus:before,&:hover:before{transform-origin:left;transform:scaleX(1)}}}}.btn-placeholder,.hamburger{display:none}@media(width>=768px){.site-nav:not(:popover-open),.site-nav:popover-open{all:unset;display:flex;align-items:center}.nav-links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}.btn-placeholder,.hamburger,.site-nav::backdrop{display:none}}@media(width<=767px){.site-nav:not(:popover-open),.site-nav:popover-open{position:fixed;inset:0;display:block;width:auto;height:auto;margin:0;padding:0;border:0;background:#0000;overflow:visible;pointer-events:none}.hamburger{position:fixed;top:1rem;right:20px;display:flex;width:44px;height:44px;padding:0;align-items:center;justify-content:center;cursor:pointer;pointer-events:auto;border:0;background:#0000;z-index:1;@container style(--motion: no-preference){transition:translate .3s}span{position:absolute;top:50%;left:50%;width:30px;height:3px;border-radius:3px;background-color:var(--header-text-color);translate:-50% -50%;@container style(--motion: no-preference){transition:rotate .3s,opacity .3s,translate .3s,background-color .3s}}span:first-child{translate:-50% calc(-50% - 9px)}span:nth-child(3){translate:-50% calc(-50% + 9px)}}.nav-links{position:fixed;inset:0 0 0 auto;box-sizing:border-box;width:calc(min(80vw,320px));height:100dvh;margin:0;padding:5rem 2rem 2rem;flex-direction:column;gap:2rem;background-color:var(--header-nav-background-color);text-align:right;overflow-y:auto;overscroll-behavior:contain;translate:100%;visibility:hidden;pointer-events:none;@container style(--motion: no-preference){transition:translate .35s cubic-bezier(.16,1,.3,1),visibility .35s allow-discrete}li{display:block;margin:0;a{color:var(--header-nav-text-color);font-size:1.2rem}}}.site-nav:popover-open .nav-links{translate:0;visibility:visible;pointer-events:auto}.btn-placeholder{display:block;width:44px;height:44px}.site-nav::backdrop{display:block;background:light-dark(#0006,#0009);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.site-nav:popover-open .hamburger{span{background-color:var(--header-nav-text-color)}span:first-child{rotate:45deg;translate:-50% -50%}span:nth-child(2){opacity:0}span:nth-child(3){rotate:-45deg;translate:-50% -50%}}@container html scroll-state(scrolled: block-end){.site-nav:not(:popover-open) .hamburger{translate:0 -150%}}}}
+    #globals{--header-background-color:#0000;--header-text-color:#0000;--header-rule-color:#0000}html{container-type:scroll-state;container-name:html}.component-header-h3ad34{--header-vertical-padding:1rem;display:contents;.site-header-wrapper{container-type:scroll-state;container-name:header;position:sticky;top:0;z-index:100;overflow-x:clip}.site-header{background-color:var(--header-background-color);padding:var(--header-vertical-padding) calc(50vw - 600px);border-bottom:1px solid var(--header-rule-color);position:relative;max-width:100dvw;box-sizing:border-box;@media(width<=1240px){max-width:100dvw;padding:var(--header-vertical-padding) 20px}translate:0 0;@container style(--motion: no-preference){transition:translate .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}&:has(:popover-open){translate:0 0!important}@container header scroll-state(stuck: top){-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 10px light-dark(#00000014,#0000004d)}@container html scroll-state(scrolled: block-end){&:not(:focus-within){translate:0 -100%}}@container html scroll-state(scrolled: block-start){&:not(:focus-within){translate:0 0}}}.navbar{display:flex;justify-content:space-between;align-items:center;position:relative}.logo{height:50px;width:250px;svg{.text{fill:var(--header-text-color)}}}.nav-links{box-sizing:border-box;list-style:none;display:flex;gap:1.5rem;margin:0;padding:0;background-color:var(--header-background-color);li{display:inline;a{-webkit-text-decoration:none;text-decoration:none;color:var(--header-text-color);font-weight:700;position:relative;&:before{content:"";position:absolute;width:100%;height:4px;border-radius:4px;background-color:var(--hygiene-green);bottom:-3px;left:0;transform-origin:right;transform:scaleX(0);@container style(--motion: no-preference){transition:transform .2s ease-in-out}}&:focus:before,&:hover:before{transform-origin:left;transform:scaleX(1)}}}}.btn-placeholder,.hamburger{display:none}@media(width>=768px){.site-nav:not(:popover-open),.site-nav:popover-open{all:unset;display:flex;align-items:center}.nav-links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}.btn-placeholder,.hamburger,.site-nav::backdrop{display:none}}@media(width<=767px){.site-nav:not(:popover-open),.site-nav:popover-open{position:fixed;inset:0;display:block;width:auto;height:auto;margin:0;padding:0;border:0;background:#0000;overflow:visible;pointer-events:none}.hamburger{position:fixed;top:1rem;right:20px;display:flex;width:44px;height:44px;padding:0;align-items:center;justify-content:center;cursor:pointer;pointer-events:auto;border:0;background:#0000;z-index:1;@container style(--motion: no-preference){transition:translate .3s}span{position:absolute;top:50%;left:50%;width:30px;height:3px;border-radius:3px;background-color:var(--header-text-color);translate:-50% -50%;@container style(--motion: no-preference){transition:rotate .3s,opacity .3s,translate .3s,background-color .3s}}span:first-child{translate:-50% calc(-50% - 9px)}span:nth-child(3){translate:-50% calc(-50% + 9px)}}.nav-links{position:fixed;inset:0 0 0 auto;box-sizing:border-box;width:min(80vw,320px);height:100dvh;margin:0;padding:5rem 2rem 2rem;flex-direction:column;gap:2rem;background-color:var(--header-nav-background-color);text-align:right;overflow-y:auto;overscroll-behavior:contain;translate:100%;visibility:hidden;pointer-events:none;@container style(--motion: no-preference){transition:translate .35s cubic-bezier(.16,1,.3,1),visibility .35s allow-discrete}li{display:block;margin:0;a{color:var(--header-nav-text-color);font-size:1.2rem}}}.site-nav:popover-open .nav-links{translate:0;visibility:visible;pointer-events:auto}.btn-placeholder{display:block;width:44px;height:44px}.site-nav::backdrop{display:block;background:light-dark(#0006,#0009);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.site-nav:popover-open .hamburger{span{background-color:var(--header-nav-text-color)}span:first-child{rotate:45deg;translate:-50% -50%}span:nth-child(2){opacity:0}span:nth-child(3){rotate:-45deg;translate:-50% -50%}}@container html scroll-state(scrolled: block-end){.site-nav:not(:popover-open) .hamburger{translate:0 -150%}}}}
     #globals{--primary-blue:#0000;--text-color:#0000}.component-footer-8fpz1b{display:contents;footer{background-color:var(--primary-blue);color:var(--text-color);padding-top:2rem;padding-bottom:2rem;margin-top:2rem;.container.footer-columns{display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;text-align:left;margin-bottom:2rem}.footer-column{flex:1;min-width:150px;padding:0 1rem;h4{color:#fff;margin-bottom:.5rem;font-weight:700;border-bottom:1px solid #fff3}ul{list-style:none;padding:0;margin:0;li{margin-bottom:.25rem}}}a{color:#fff;-webkit-text-decoration:none;text-decoration:none;border-bottom:1px solid #ffffff4d;transition:border-color .3s;&:hover{border-color:#fff}}.copyright{text-align:center;margin-top:1rem;padding-top:1rem;font-size:.9rem;p{margin:.25rem 0}}}}
   </style>
 </head>
@@ -2250,7 +2250,7 @@
                 <h3>Seaview Cafe</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Seaview Caf? Seaview Cafeteria</span><br>          <span>Ocean Beach Amusement Park</span><br>          <span>South Promenade</span><br>          <span>South Shields</span><br>        <span itemprop="postalCode">NE33 2LN</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -5293,18 +5293,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1678402">
-                <h3>NIC Services Group (GDC/Honest Dining Lt</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/nic-services-group-gdchonest-dining-lt-1678402" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1678403">
                 <h3>Slimming World Franchise</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -5878,18 +5866,6 @@
 </div>
 
                 <a href="/region-north-east/greggs-1678492" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1678496">
-                <h3>Tino&#39;s</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Murrays Social Club</span><br>          <span>Fellgate Avenue</span><br>          <span>Jarrow</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE32 4LZ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/tinos-1678496" class="details-link">
                   More
                 </a>
               </div>
@@ -6802,6 +6778,18 @@
 </div>
 
                 <a href="/region-north-east/south-shields-raw-honey-1678637" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1678638">
+                <h3>Fresh Green fruit and vegetables, Indian Grocery</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>177-179 Prince Edward Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE34 8PL</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/fresh-green-fruit-and-vegetables-indian-grocery-1678638" class="details-link">
                   More
                 </a>
               </div>
@@ -8110,30 +8098,6 @@
 </div>
 
                 <a href="/region-north-east/royal-voluntary-service-1685428" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1690878">
-                <h3>Sutton Residents Association</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>210-212 Prince Edward Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE34 7QD</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/sutton-residents-association-1690878" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1690881">
-                <h3>Savers</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>13 Denmark Centre</span><br>          <span>Fowler Street</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 2LR</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/savers-1690881" class="details-link">
                   More
                 </a>
               </div>
@@ -11976,18 +11940,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1969188">
-                <h3>Party Peeps</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/party-peeps-1969188" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1969189">
                 <h3>HAF Sarah Howe Cookson School of Dance Ltd</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -12057,30 +12009,6 @@
 </div>
 
                 <a href="/region-north-east/veterans-at-ease-enterprise-ltd-1972073" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1977866">
-                <h3>Flavour First Bakes</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/flavour-first-bakes-1977866" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1977867">
-                <h3>El&#39;s Bakery</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>24 Dean Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 3PT</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/els-bakery-1977867" class="details-link">
                   More
                 </a>
               </div>
@@ -12168,18 +12096,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1988944">
-                <h3>Piano Lounge &amp; Restaurant</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 Blackett Street</span><br>          <span>Hebburn</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE31 1ST</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/piano-lounge-restaurant-1988944" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1988945">
                 <h3>Sunshine Nursery</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -12189,54 +12105,6 @@
 </div>
 
                 <a href="/region-north-east/sunshine-nursery-1988945" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1988946">
-                <h3>Bake n Brew</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>108 Finchale Road</span><br>          <span>Hebburn</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE31 2JT</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/bake-n-brew-1988946" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1988947">
-                <h3>Hebburn Discount Store</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>9-13 St James Mall</span><br>          <span>Hebburn</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE31 1LE</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/hebburn-discount-store-1988947" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1988949">
-                <h3>Afro-Naija Store</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Unit 2</span><br>          <span>5 Frederick Street</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 5DY</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/afro-naija-store-1988949" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1988950">
-                <h3>Crumbz</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/crumbz-1988950" class="details-link">
                   More
                 </a>
               </div>
@@ -12264,66 +12132,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1993486">
-                <h3>The Chichester Arms</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 Chichester Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 4AA</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-chichester-arms-1993486" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1999153">
-                <h3>Smiler&#39;s News</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>52 Horsley Hill Square</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE34 6RF</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/smilers-news-1999153" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1999154">
-                <h3>Pick N Chew</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>15 Gilbert Street</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 5HF</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/pick-n-chew-1999154" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1999155">
-                <h3>Eko L&#39;Awa</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>146 Ocean Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 2JF</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/eko-lawa-1999155" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1999156">
-                <h3>The Grey Hen</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>141 Temple Park Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE34 0EN</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-grey-hen-1999156" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2006733">
                 <h3>SHAWARMA STATION</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -12333,90 +12141,6 @@
 </div>
 
                 <a href="/region-north-east/shawarma-station-2006733" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2006734">
-                <h3>The Cottage Tavern</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>The Cottage Tavern. The Cottage Tavern</span><br>          <span>Shields Road</span><br>          <span>Cleadon</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">SR6 7PL</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-cottage-tavern-2006734" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2006735">
-                <h3>Rising Sun Inn</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>40 North Road</span><br>          <span>Boldon Colliery</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE35 9AX</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/rising-sun-inn-2006735" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2006736">
-                <h3>Made With Butter</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/made-with-butter-2006736" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2011016">
-                <h3>Amy&#39;s Home Treats</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/amys-home-treats-2011016" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2011017">
-                <h3>Beth &amp; Butter</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/beth-butter-2011017" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2011018">
-                <h3>Baxter&#39;s Bites</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/baxters-bites-2011018" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2011019">
-                <h3>Scran Station</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>113-115 Edinburgh Road</span><br>          <span>Jarrow</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE32 4BB</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/scran-station-2011019" class="details-link">
                   More
                 </a>
               </div>
@@ -12432,78 +12156,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2016760">
-                <h3>The Chamber Restaurant</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 South Avenue</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE34 6QZ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-chamber-restaurant-2016760" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2016761">
-                <h3>Brandling Junction</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>5 Station Terrace</span><br>          <span>East Boldon</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE36 0LJ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/brandling-junction-2016761" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2016762">
-                <h3>Glitter Bakes</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/glitter-bakes-2016762" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2016763">
-                <h3>Primerose Fishgrill</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>54 Norham Terrace</span><br>          <span>Jarrow</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE32 5QZ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/primerose-fishgrill-2016763" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2016764">
-                <h3>Best One Fowler Street</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>8 Fowler Street</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 1NF</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/best-one-fowler-street-2016764" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2019457">
-                <h3>Cake,Darling</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/cakedarling-2019457" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2019458">
                 <h3>Sunflower Community Kitchen CIC</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -12513,42 +12165,6 @@
 </div>
 
                 <a href="/region-north-east/sunflower-community-kitchen-cic-2019458" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2019459">
-                <h3>Kurdish Bite</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>3-5 Stanhope Parade</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 4BA</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/kurdish-bite-2019459" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2019460">
-                <h3>Online Shopping Group Ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/online-shopping-group-ltd-2019460" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2019461">
-                <h3>Shergill Fish and Chips</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>198 Stanhope Road</span><br>          <span>South Shields</span><br>          <span>Tyne & Wear</span><br>        <span itemprop="postalCode">NE33 4TA</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/shergill-fish-and-chips-2019461" class="details-link">
                   More
                 </a>
               </div>

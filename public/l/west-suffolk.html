@@ -46,7 +46,7 @@
     var(--hygiene-green)
   );--button-cta-color-hover:light-dark(#000, #001)}[inert],[inert] *{opacity:.5;pointer-events:none;cursor:default;-webkit-user-select:none;user-select:none}body{font-family:system-ui,-apple-system,sans-serif;line-height:1.6;margin:0;padding:0;background-color:var(--body-background);color:var(--text-color)}a{color:light-dark(var(--primary-blue-lowlight),var(--primary-blue-highlight));-webkit-text-decoration:none;text-decoration:none;&:hover{text-decoration-line:underline}}.container{max-width:1200px;margin:0 auto;padding:0 20px}.box-shadow,.box-shadow-hover{border:var(--box-shadow-border);box-shadow:var(--box-shadow);box-sizing:border-box}.box-shadow-hover:hover{box-shadow:var(--box-shadow-hover)}.input{background-color:var(--input-bg);border:1px solid var(--input-border);color:var(--text-color);border-radius:4px;font-size:1em;padding:10px}[hidden]:not([hidden=until-found]){display:none!important}
     #globals{--hygiene-green:#0000;--background-highlight-color:#0000;--text-highlight-color:#0000}.content-k3nm4l{display:contents;h1{font-size:2em;border-bottom:1px solid var(--hygiene-green)}h3{font-size:1em;font-weight:700;margin-top:0}label[for=filter-input]{display:block;margin-bottom:.5rem}#filter-input{width:100%;padding:.5rem;margin-bottom:1rem}.establishment{padding:1rem 0;display:block;position:relative;&.hidden{display:none}.details-link{display:block;position:absolute;inset:0;z-index:1;text-indent:-9999px;&:hover{display:flex;flex-direction:column-reverse;text-align:right;padding-right:1rem;padding-bottom:1rem}}&:has(a:hover){background-color:var(--background-highlight-color);color:var(--text-highlight-color);margin-left:-1rem;margin-right:-1rem;padding-left:1rem;padding-right:1rem;border-radius:9px}}.map-link{position:relative;z-index:2}hr{border:none;border-top:1px solid var(--hygiene-green);display:none}.establishment:not(.hidden)~hr:has(+.establishment:not(.hidden)){display:block}.component-address-bm1bdvu{display:contents;address{font-style:normal}}}
-    #globals{--header-background-color:#0000;--header-text-color:#0000;--header-rule-color:#0000}html{container-type:scroll-state;container-name:html}.component-header-h3ad34{--header-vertical-padding:1rem;display:contents;.site-header-wrapper{container-type:scroll-state;container-name:header;position:sticky;top:0;z-index:100;overflow-x:clip}.site-header{background-color:var(--header-background-color);padding:var(--header-vertical-padding) calc(50vw - 600px);border-bottom:1px solid var(--header-rule-color);position:relative;max-width:100dvw;box-sizing:border-box;@media(width<=1240px){max-width:100dvw;padding:var(--header-vertical-padding) 20px}translate:0 0;@container style(--motion: no-preference){transition:translate .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}&:has(:popover-open){translate:0 0!important}@container header scroll-state(stuck: top){-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 10px light-dark(#00000014,#0000004d)}@container html scroll-state(scrolled: block-end){&:not(:focus-within){translate:0 -100%}}@container html scroll-state(scrolled: block-start){&:not(:focus-within){translate:0 0}}}.navbar{display:flex;justify-content:space-between;align-items:center;position:relative}.logo{height:50px;width:250px;svg{.text{fill:var(--header-text-color)}}}.nav-links{box-sizing:border-box;list-style:none;display:flex;gap:1.5rem;margin:0;padding:0;background-color:var(--header-background-color);li{display:inline;a{-webkit-text-decoration:none;text-decoration:none;color:var(--header-text-color);font-weight:700;position:relative;&:before{content:"";position:absolute;width:100%;height:4px;border-radius:4px;background-color:var(--hygiene-green);bottom:-3px;left:0;transform-origin:right;transform:scaleX(0);@container style(--motion: no-preference){transition:transform .2s ease-in-out}}&:focus:before,&:hover:before{transform-origin:left;transform:scaleX(1)}}}}.btn-placeholder,.hamburger{display:none}@media(width>=768px){.site-nav:not(:popover-open),.site-nav:popover-open{all:unset;display:flex;align-items:center}.nav-links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}.btn-placeholder,.hamburger,.site-nav::backdrop{display:none}}@media(width<=767px){.site-nav:not(:popover-open),.site-nav:popover-open{position:fixed;inset:0;display:block;width:auto;height:auto;margin:0;padding:0;border:0;background:#0000;overflow:visible;pointer-events:none}.hamburger{position:fixed;top:1rem;right:20px;display:flex;width:44px;height:44px;padding:0;align-items:center;justify-content:center;cursor:pointer;pointer-events:auto;border:0;background:#0000;z-index:1;@container style(--motion: no-preference){transition:translate .3s}span{position:absolute;top:50%;left:50%;width:30px;height:3px;border-radius:3px;background-color:var(--header-text-color);translate:-50% -50%;@container style(--motion: no-preference){transition:rotate .3s,opacity .3s,translate .3s,background-color .3s}}span:first-child{translate:-50% calc(-50% - 9px)}span:nth-child(3){translate:-50% calc(-50% + 9px)}}.nav-links{position:fixed;inset:0 0 0 auto;box-sizing:border-box;width:calc(min(80vw,320px));height:100dvh;margin:0;padding:5rem 2rem 2rem;flex-direction:column;gap:2rem;background-color:var(--header-nav-background-color);text-align:right;overflow-y:auto;overscroll-behavior:contain;translate:100%;visibility:hidden;pointer-events:none;@container style(--motion: no-preference){transition:translate .35s cubic-bezier(.16,1,.3,1),visibility .35s allow-discrete}li{display:block;margin:0;a{color:var(--header-nav-text-color);font-size:1.2rem}}}.site-nav:popover-open .nav-links{translate:0;visibility:visible;pointer-events:auto}.btn-placeholder{display:block;width:44px;height:44px}.site-nav::backdrop{display:block;background:light-dark(#0006,#0009);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.site-nav:popover-open .hamburger{span{background-color:var(--header-nav-text-color)}span:first-child{rotate:45deg;translate:-50% -50%}span:nth-child(2){opacity:0}span:nth-child(3){rotate:-45deg;translate:-50% -50%}}@container html scroll-state(scrolled: block-end){.site-nav:not(:popover-open) .hamburger{translate:0 -150%}}}}
+    #globals{--header-background-color:#0000;--header-text-color:#0000;--header-rule-color:#0000}html{container-type:scroll-state;container-name:html}.component-header-h3ad34{--header-vertical-padding:1rem;display:contents;.site-header-wrapper{container-type:scroll-state;container-name:header;position:sticky;top:0;z-index:100;overflow-x:clip}.site-header{background-color:var(--header-background-color);padding:var(--header-vertical-padding) calc(50vw - 600px);border-bottom:1px solid var(--header-rule-color);position:relative;max-width:100dvw;box-sizing:border-box;@media(width<=1240px){max-width:100dvw;padding:var(--header-vertical-padding) 20px}translate:0 0;@container style(--motion: no-preference){transition:translate .3s cubic-bezier(.22,1,.36,1),box-shadow .3s}&:has(:popover-open){translate:0 0!important}@container header scroll-state(stuck: top){-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 10px light-dark(#00000014,#0000004d)}@container html scroll-state(scrolled: block-end){&:not(:focus-within){translate:0 -100%}}@container html scroll-state(scrolled: block-start){&:not(:focus-within){translate:0 0}}}.navbar{display:flex;justify-content:space-between;align-items:center;position:relative}.logo{height:50px;width:250px;svg{.text{fill:var(--header-text-color)}}}.nav-links{box-sizing:border-box;list-style:none;display:flex;gap:1.5rem;margin:0;padding:0;background-color:var(--header-background-color);li{display:inline;a{-webkit-text-decoration:none;text-decoration:none;color:var(--header-text-color);font-weight:700;position:relative;&:before{content:"";position:absolute;width:100%;height:4px;border-radius:4px;background-color:var(--hygiene-green);bottom:-3px;left:0;transform-origin:right;transform:scaleX(0);@container style(--motion: no-preference){transition:transform .2s ease-in-out}}&:focus:before,&:hover:before{transform-origin:left;transform:scaleX(1)}}}}.btn-placeholder,.hamburger{display:none}@media(width>=768px){.site-nav:not(:popover-open),.site-nav:popover-open{all:unset;display:flex;align-items:center}.nav-links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0}.btn-placeholder,.hamburger,.site-nav::backdrop{display:none}}@media(width<=767px){.site-nav:not(:popover-open),.site-nav:popover-open{position:fixed;inset:0;display:block;width:auto;height:auto;margin:0;padding:0;border:0;background:#0000;overflow:visible;pointer-events:none}.hamburger{position:fixed;top:1rem;right:20px;display:flex;width:44px;height:44px;padding:0;align-items:center;justify-content:center;cursor:pointer;pointer-events:auto;border:0;background:#0000;z-index:1;@container style(--motion: no-preference){transition:translate .3s}span{position:absolute;top:50%;left:50%;width:30px;height:3px;border-radius:3px;background-color:var(--header-text-color);translate:-50% -50%;@container style(--motion: no-preference){transition:rotate .3s,opacity .3s,translate .3s,background-color .3s}}span:first-child{translate:-50% calc(-50% - 9px)}span:nth-child(3){translate:-50% calc(-50% + 9px)}}.nav-links{position:fixed;inset:0 0 0 auto;box-sizing:border-box;width:min(80vw,320px);height:100dvh;margin:0;padding:5rem 2rem 2rem;flex-direction:column;gap:2rem;background-color:var(--header-nav-background-color);text-align:right;overflow-y:auto;overscroll-behavior:contain;translate:100%;visibility:hidden;pointer-events:none;@container style(--motion: no-preference){transition:translate .35s cubic-bezier(.16,1,.3,1),visibility .35s allow-discrete}li{display:block;margin:0;a{color:var(--header-nav-text-color);font-size:1.2rem}}}.site-nav:popover-open .nav-links{translate:0;visibility:visible;pointer-events:auto}.btn-placeholder{display:block;width:44px;height:44px}.site-nav::backdrop{display:block;background:light-dark(#0006,#0009);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.site-nav:popover-open .hamburger{span{background-color:var(--header-nav-text-color)}span:first-child{rotate:45deg;translate:-50% -50%}span:nth-child(2){opacity:0}span:nth-child(3){rotate:-45deg;translate:-50% -50%}}@container html scroll-state(scrolled: block-end){.site-nav:not(:popover-open) .hamburger{translate:0 -150%}}}}
     #globals{--primary-blue:#0000;--text-color:#0000}.component-footer-8fpz1b{display:contents;footer{background-color:var(--primary-blue);color:var(--text-color);padding-top:2rem;padding-bottom:2rem;margin-top:2rem;.container.footer-columns{display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;text-align:left;margin-bottom:2rem}.footer-column{flex:1;min-width:150px;padding:0 1rem;h4{color:#fff;margin-bottom:.5rem;font-weight:700;border-bottom:1px solid #fff3}ul{list-style:none;padding:0;margin:0;li{margin-bottom:.25rem}}}a{color:#fff;-webkit-text-decoration:none;text-decoration:none;border-bottom:1px solid #ffffff4d;transition:border-color .3s;&:hover{border-color:#fff}}.copyright{text-align:center;margin-top:1rem;padding-top:1rem;font-size:.9rem;p{margin:.25rem 0}}}}
   </style>
 </head>
@@ -230,18 +230,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="167734">
-                <h3>Unique</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>2 Sun Lane</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8EW</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/unique-167734" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="167888">
                 <h3>Tuddenham Cricket Club</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -251,30 +239,6 @@
 </div>
 
                 <a href="/region-east-of-england/tuddenham-cricket-club-167888" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="168049">
-                <h3>Argos Store</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>56-57 The Guineas Shopping Centre</span><br>          <span>The Rookery</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8HT</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/argos-store-168049" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="168193">
-                <h3>Village Hall</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>The Street</span><br>          <span>Eriswell</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP27 9BH</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/village-hall-168193" class="details-link">
                   More
                 </a>
               </div>
@@ -376,7 +340,7 @@
                 <h3>Crown Catering</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Main Kitchen</span><br>          <span>Tattersalls</span><br>          <span>The Avenue</span><br>          <span>Newmarket</span><br>        <span itemprop="postalCode">CB8 9AU</span>
+          <span>Tattersalls</span><br>          <span>The Avenue</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 9AY</span>
   </address>
 </div>
 
@@ -393,6 +357,18 @@
 </div>
 
                 <a href="/region-east-of-england/bartboots-ices-323724" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1113612">
+                <h3>Risby Hall Nursing Home - Hall</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Risby Hall Nursing Home</span><br>          <span>Hall Lane</span><br>          <span>Risby</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP28 6RS</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/risby-hall-nursing-home-hall-1113612" class="details-link">
                   More
                 </a>
               </div>
@@ -1237,14 +1213,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1673462">
-                <h3>RISBY HALL NURSING HOME LTD</h3>
+                <h3>Unique</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Risby Hall Nursing Home - Hall Risby Hall Nursing</span><br>          <span>Hall Lane</span><br>          <span>Risby</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP28 6RS</span>
+          <span>2 Sun Lane</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8EW</span>
   </address>
 </div>
 
-                <a href="/region-east-of-england/risby-hall-nursing-home-ltd-1673462" class="details-link">
+                <a href="/region-east-of-england/unique-1673462" class="details-link">
                   More
                 </a>
               </div>
@@ -1428,18 +1404,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1673490">
-                <h3>Mildenhall Town Football Club</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Mildenhall Town Fc</span><br>          <span>Recreation Way</span><br>          <span>Mildenhall</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP28 7HG</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/mildenhall-town-football-club-1673490" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1673491">
                 <h3>Frederick Hiam Foods</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -1564,7 +1528,7 @@
                 <h3>Kentford Village Stores</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Post Office</span><br>          <span>45 Moulton Avenue</span><br>          <span>Kentford</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8QX</span>
+          <span>Post Office Kentford Stores</span><br>          <span>45 Moulton Avenue</span><br>          <span>Kentford</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8QX</span>
   </address>
 </div>
 
@@ -1969,14 +1933,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1673559">
-                <h3>High Flyer - Foodamour</h3>
+                <h3>High Flyer Cafe</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>Tattersalls</span><br>          <span>The Avenue</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 9AY</span>
   </address>
 </div>
 
-                <a href="/region-east-of-england/high-flyer-foodamour-1673559" class="details-link">
+                <a href="/region-east-of-england/high-flyer-cafe-1673559" class="details-link">
                   More
                 </a>
               </div>
@@ -1989,18 +1953,6 @@
 </div>
 
                 <a href="/region-east-of-england/lakenheath-indoor-bowls-club-1673560" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1673561">
-                <h3>QD Stores</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>42 High Street</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8LB</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/qd-stores-1673561" class="details-link">
                   More
                 </a>
               </div>
@@ -3157,7 +3109,7 @@
                 <h3>Starbucks</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Flat</span><br>          <span>61 High Street</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8NA</span>
+          <span>Starbuck Coffee</span><br>          <span>61 High Street</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8NA</span>
   </address>
 </div>
 
@@ -3848,18 +3800,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1673812">
-                <h3>Spar</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Spar Shop</span><br>          <span>The Seahorse</span><br>          <span>Vicarage Road</span><br>          <span>Newmarket</span><br>        <span itemprop="postalCode">CB8 8HP</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/spar-1673812" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1673813">
                 <h3>The Fox Inn</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -4157,18 +4097,6 @@
 </div>
 
                 <a href="/region-east-of-england/red-lodge-steak-house-1673861" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1673863">
-                <h3>True Devil Wings</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/true-devil-wings-1673863" class="details-link">
                   More
                 </a>
               </div>
@@ -4672,18 +4600,6 @@
 </div>
 
                 <a href="/region-east-of-england/samu-kitchen-1673937" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1673939">
-                <h3>Madeira Cafe</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>22 Queen Street</span><br>          <span>Haverhill</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB9 9EF</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/madeira-cafe-1673939" class="details-link">
                   More
                 </a>
               </div>
@@ -6035,7 +5951,7 @@
                 <h3>Premier Inn</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Enterprise Park</span><br>          <span>Etna Road</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 1JZ</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -7505,14 +7421,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1674388">
-                <h3>Caterlink at Bury St Edmunds County Upper School</h3>
+                <h3>Caterlink at Bury St Edmunds County High School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Caterlink at Bury St. Edmunds County Upper</span><br>          <span>Beetons Way</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP32 6RF</span>
+          <span>Caterlink at Bury St. Edmunds County High</span><br>          <span>Beetons Way</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP32 6RF</span>
   </address>
 </div>
 
-                <a href="/region-east-of-england/caterlink-at-bury-st-edmunds-county-upper-school-1674388" class="details-link">
+                <a href="/region-east-of-england/caterlink-at-bury-st-edmunds-county-high-school-1674388" class="details-link">
                   More
                 </a>
               </div>
@@ -8091,14 +8007,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1674476">
-                <h3>Robert Redman T/A TJ&#39;s Chicken</h3>
+                <h3>TJ&#39;s Chicken</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-east-of-england/robert-redman-ta-tjs-chicken-1674476" class="details-link">
+                <a href="/region-east-of-england/tjs-chicken-1674476" class="details-link">
                   More
                 </a>
               </div>
@@ -9480,18 +9396,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1674788">
-                <h3>The Befriending Scheme</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/the-befriending-scheme-1674788" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1674789">
                 <h3>KFC.</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -9851,18 +9755,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1674845">
-                <h3>The Beerhouse</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>The Beerhouse. The Beerhouse</span><br>          <span>1 Tayfen Road</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP32 6BH</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/the-beerhouse-1674845" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1674848">
                 <h3>Little Angels Daycare</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -9924,14 +9816,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1674856">
-                <h3>eats at Barningham Primary School</h3>
+                <h3>Vertas Group Ltd at Barningham Primary School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Barningham Cevc Primary School</span><br>          <span>Church Road</span><br>          <span>Barningham</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP31 1DD</span>
+      <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-east-of-england/eats-at-barningham-primary-school-1674856" class="details-link">
+                <a href="/region-east-of-england/vertas-group-ltd-at-barningham-primary-school-1674856" class="details-link">
                   More
                 </a>
               </div>
@@ -10244,18 +10136,6 @@
 </div>
 
                 <a href="/region-east-of-england/east-of-england-co-op-1674905" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1674907">
-                <h3>Hundon Village Shop</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Village Shop and Post Office. Village Shop And</span><br>          <span>North Street</span><br>          <span>Hundon</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CO10 8EE</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/hundon-village-shop-1674907" class="details-link">
                   More
                 </a>
               </div>
@@ -11733,18 +11613,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1732173">
-                <h3>Latin Cravings</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/latin-cravings-1732173" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1732175">
                 <h3>Chris King</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -12946,14 +12814,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1796471">
-                <h3>THE BARN</h3>
+                <h3>Stoke-By-Clare Village Hall</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-east-of-england/the-barn-1796471" class="details-link">
+                <a href="/region-east-of-england/stoke-by-clare-village-hall-1796471" class="details-link">
                   More
                 </a>
               </div>
@@ -13258,14 +13126,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1799037">
-                <h3>The Soup Bowl</h3>
+                <h3>Gt Livermere Village Hall</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Gt Livermere Village Hall Village Hall</span><br>          <span>Troston Road</span><br>          <span>Great Livermere</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP31 1JL</span>
+          <span>Village Hall</span><br>          <span>Troston Road</span><br>          <span>Great Livermere</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP31 1JL</span>
   </address>
 </div>
 
-                <a href="/region-east-of-england/the-soup-bowl-1799037" class="details-link">
+                <a href="/region-east-of-england/gt-livermere-village-hall-1799037" class="details-link">
                   More
                 </a>
               </div>
@@ -13784,18 +13652,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1832543">
-                <h3>Heartwood Housing Ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Ixworth Court</span><br>          <span>Peddars Close</span><br>          <span>Ixworth</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP31 2HD</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/heartwood-housing-ltd-1832543" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1832544">
                 <h3>Lakenheath Fish and Chips</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -14241,14 +14097,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1857689">
-                <h3>No One Goes Hungry</h3>
+                <h3>Temple Truffles</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-east-of-england/no-one-goes-hungry-1857689" class="details-link">
+                <a href="/region-east-of-england/temple-truffles-1857689" class="details-link">
                   More
                 </a>
               </div>
@@ -14648,18 +14504,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1884004">
-                <h3>St Edmund&#39;s Chicken, pizza and kebab house</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>59 St Johns Street</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 1SJ</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/st-edmunds-chicken-pizza-and-kebab-house-1884004" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1884005">
                 <h3>ARK Homekitchen</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -14944,18 +14788,6 @@
 </div>
 
                 <a href="/region-east-of-england/ts-traditional-pie-mash-1898942" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1898943">
-                <h3>Deep Blue</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>22 Market Street</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8EE</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/deep-blue-1898943" class="details-link">
                   More
                 </a>
               </div>
@@ -15523,14 +15355,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1915132">
-                <h3>Crosdales</h3>
+                <h3>Croasdales</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Croasdales</span><br>          <span>1 The Traverse</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 1BJ</span>
+          <span>1 The Traverse</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 1BJ</span>
   </address>
 </div>
 
-                <a href="/region-east-of-england/crosdales-1915132" class="details-link">
+                <a href="/region-east-of-england/croasdales-1915132" class="details-link">
                   More
                 </a>
               </div>
@@ -16852,6 +16684,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="1964994">
+                <h3>Herbalogic Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/herbalogic-ltd-1964994" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="1964995">
                 <h3>Doughlicious Delights</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -16932,6 +16776,18 @@
 </div>
 
                 <a href="/region-east-of-england/clickin-it-1970255" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1970259">
+                <h3>Kay Pops</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/kay-pops-1970259" class="details-link">
                   More
                 </a>
               </div>
@@ -17299,7 +17155,7 @@
                 <h3>Miquill</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>All Saints' CE Primary School</span><br>          <span>Vicarage Road</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8JE</span>
+          <span>Miquill Catering Ltd All Saints' CE Primary School</span><br>          <span>Vicarage Road</span><br>          <span>Newmarket</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB8 8JE</span>
   </address>
 </div>
 
@@ -17376,6 +17232,18 @@
 </div>
 
                 <a href="/region-east-of-england/pop-up-kitchen-1978950" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1978952">
+                <h3>Swirls &amp;  Pearls</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/swirls-pearls-1978952" class="details-link">
                   More
                 </a>
               </div>
@@ -17568,6 +17436,30 @@
 </div>
 
                 <a href="/region-east-of-england/bury-deaf-1985583" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1985584">
+                <h3>Pizza GoGo</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>5 Stamford Court</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 2DF</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/pizza-gogo-1985584" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1990045">
+                <h3>Juva Alavita</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/juva-alavita-1990045" class="details-link">
                   More
                 </a>
               </div>
@@ -17799,18 +17691,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2009296">
-                <h3>On The Spot Van</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Police Station</span><br>          <span>Swan Lane</span><br>          <span>Haverhill</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CB9 9EQ</span>
-  </address>
-</div>
-
-                <a href="/region-east-of-england/on-the-spot-van-2009296" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2011167">
                 <h3>The Tack Room</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -17916,6 +17796,114 @@
 </div>
 
                 <a href="/region-east-of-england/culford-nursery-school-2018117" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021196">
+                <h3>Bardwell Primary School Wraparound Care</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Bardwell Cevc Primary School</span><br>          <span>School Lane</span><br>          <span>Bardwell</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP31 1AD</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/bardwell-primary-school-wraparound-care-2021196" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021197">
+                <h3>CLARE BEARS COMMUNITY PRE-SCHOOL LIMITED</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Old School Community Centre</span><br>          <span>Callis Street</span><br>          <span>Clare</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CO10 8PX</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/clare-bears-community-pre-school-limited-2021197" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021198">
+                <h3>Howard&#39;s fish bar</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Howard's fish bar</span><br>          <span>8 St Olaves Precinct</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP32 6SP</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/howards-fish-bar-2021198" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021199">
+                <h3>Bury St Edmunds Quakers</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Friends Meeting House</span><br>          <span>St Johns Street</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 1SJ</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/bury-st-edmunds-quakers-2021199" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021200">
+                <h3>Village Shop and Post Office</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Village Shop and Post Office. Village Shop And</span><br>          <span>North Street</span><br>          <span>Hundon</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">CO10 8EE</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/village-shop-and-post-office-2021200" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021676">
+                <h3>SHAKE A SHAKE</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>5 Stamford Court</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 2DF</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/shake-a-shake-2021676" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021677">
+                <h3>Tesco Stores Limited</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>1 St Olaves Precinct</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP32 6SP</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/tesco-stores-limited-2021677" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021678">
+                <h3>K-Mart Supermarket Limited</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>8 Risbygate Street</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 3AA</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/k-mart-supermarket-limited-2021678" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021679">
+                <h3>So bar</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>1-3 Langton Place</span><br>          <span>Bury St Edmunds</span><br>          <span>Suffolk</span><br>        <span itemprop="postalCode">IP33 1NE</span>
+  </address>
+</div>
+
+                <a href="/region-east-of-england/so-bar-2021679" class="details-link">
                   More
                 </a>
               </div>
