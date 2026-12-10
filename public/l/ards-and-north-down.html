@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -815,18 +815,6 @@
 </div>
 
                 <a href="/region-northern-ireland/burger-king-952424" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="952425">
-                <h3>SOMETHING FISHY NI LTD (Stall)</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-northern-ireland/something-fishy-ni-ltd-stall-952425" class="details-link">
                   More
                 </a>
               </div>
@@ -4602,7 +4590,7 @@
                 <h3>BRIAN COFFEY</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>157 Main Road</span><br>          <span>Portavogie</span><br>          <span>Portavogie</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT22 1DA</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -12434,18 +12422,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1786457">
-                <h3>CLAIRE&#39;S ACCESSORIES</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Circular Road</span><br>          <span>Corporation South</span><br>          <span>Newtownards</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT23 4EU</span>
-  </address>
-</div>
-
-                <a href="/region-northern-ireland/claires-accessories-1786457" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1786459">
                 <h3>Captains Table</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -13223,18 +13199,6 @@
 </div>
 
                 <a href="/region-northern-ireland/gaze-express-1844748" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1853503">
-                <h3>West Wind Chippy</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>53 Shackleton Walk</span><br>          <span>Scrabo</span><br>          <span>Newtownards</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT23 4RE</span>
-  </address>
-</div>
-
-                <a href="/region-northern-ireland/west-wind-chippy-1853503" class="details-link">
                   More
                 </a>
               </div>
@@ -15122,18 +15086,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1984702">
-                <h3>NORTH DOWN CATERING</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>43-45 High Street</span><br>          <span>Bangor</span><br>        <span itemprop="postalCode">BT20 5BE</span>
-  </address>
-</div>
-
-                <a href="/region-northern-ireland/north-down-catering-1984702" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1984703">
                 <h3>Sugar Plums Play Cafe</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -15683,6 +15635,102 @@
 </div>
 
                 <a href="/region-northern-ireland/carrowdore-early-years-and-community-development-centre-2019859" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023228">
+                <h3>Tiptop treats and traybakes</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/tiptop-treats-and-traybakes-2023228" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023229">
+                <h3>Wee Treats</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>18 High Street</span><br>          <span>Corporation</span><br>          <span>Bangor</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT20 5AY</span>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/wee-treats-2023229" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023231">
+                <h3>Sundaes @ Barry&#39;s Lemon Tops</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>132 Main Street</span><br>          <span>Corporation</span><br>          <span>Bangor</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT20 4AG</span>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/sundaes-barrys-lemon-tops-2023231" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023232">
+                <h3>Sundaes Drivable - SC19NER</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>27 Cornmill Avenue</span><br>          <span>Ballycopeland</span><br>          <span>Millisle</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT22 2GN</span>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/sundaes-drivable-sc19ner-2023232" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023233">
+                <h3>Sundaes @ Capronis</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>2 Queen'S Parade</span><br>          <span>Corporation</span><br>          <span>Bangor</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT20 3BJ</span>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/sundaes-capronis-2023233" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023234">
+                <h3>Rambos</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>16c Castle Street</span><br>          <span>Newtownards</span><br>        <span itemprop="postalCode">BT23 7PA</span>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/rambos-2023234" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023235">
+                <h3>The Liquor Store</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>107 Bloomfield Road South</span><br>          <span>Bangor</span><br>          <span>Down</span><br>        <span itemprop="postalCode">BT19 7HR</span>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/the-liquor-store-2023235" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023236">
+                <h3>Leanne’s Bake</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-northern-ireland/leannes-bake-2023236" class="details-link">
                   More
                 </a>
               </div>

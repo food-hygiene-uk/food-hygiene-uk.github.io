@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -1019,18 +1019,6 @@
 </div>
 
                 <a href="/region-west-midlands/bell-green-working-mens-club-239276" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="239279">
-                <h3>The Sovereign</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>292 Charter Avenue</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV4 8DA</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/the-sovereign-239279" class="details-link">
                   More
                 </a>
               </div>
@@ -5149,14 +5137,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="240472">
-                <h3>Foxford School and Community Arts</h3>
+                <h3>Impact Food Group Trading as Dolce @ Foxford Community School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-west-midlands/foxford-school-and-community-arts-240472" class="details-link">
+                <a href="/region-west-midlands/impact-food-group-trading-as-dolce-foxford-community-school-240472" class="details-link">
                   More
                 </a>
               </div>
@@ -10055,18 +10043,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="715847">
-                <h3>Claras Kitchen</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/claras-kitchen-715847" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="717309">
                 <h3>Bangla Meat Centre</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -12704,18 +12680,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1010048">
-                <h3>Cakes and Desserts by Saima</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/cakes-and-desserts-by-saima-1010048" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1010051">
                 <h3>Aladdin Balti</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -13001,6 +12965,18 @@
 </div>
 
                 <a href="/region-west-midlands/holbrook-superstore-ltd-1031099" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1031102">
+                <h3>Shang Hoi House</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Shang Hoi House 215 Burnaby Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 4AX</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/shang-hoi-house-1031102" class="details-link">
                   More
                 </a>
               </div>
@@ -15428,14 +15404,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1252272">
-                <h3>Arco Bar &amp; Ristorante</h3>
+                <h3>Arco Bar and Ristorante also T/A Mario&#39;s</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>Arco Bar & Ristorante 13 Butts</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 3GJ</span>
   </address>
 </div>
 
-                <a href="/region-west-midlands/arco-bar-ristorante-1252272" class="details-link">
+                <a href="/region-west-midlands/arco-bar-and-ristorante-also-ta-marios-1252272" class="details-link">
                   More
                 </a>
               </div>
@@ -18449,6 +18425,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="1544550">
+                <h3>Zara Cafe and Restaurant</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>90 Paynes Lane</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 5LJ</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/zara-cafe-and-restaurant-1544550" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="1544552">
                 <h3>Blue Roof Coffee</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -18933,7 +18921,7 @@
                 <h3>Wingtrapp</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Wingtrapp 4 Cross Cheaping</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 1HG</span>
+          <span>4 Cross Cheaping</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 1HG</span>
   </address>
 </div>
 
@@ -20222,18 +20210,6 @@
 </div>
 
                 <a href="/region-west-midlands/allesley-primary-school-1641386" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1641387">
-                <h3>Hawkesbury Lodge</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Hawkesbury Lodge 2 Grange Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 6DT</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/hawkesbury-lodge-1641387" class="details-link">
                   More
                 </a>
               </div>
@@ -22085,18 +22061,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1730240">
-                <h3>The Candy Alley</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/the-candy-alley-1730240" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1730241">
                 <h3>Scott&#39;s Ices</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -22252,18 +22216,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1730272">
-                <h3>Preciousvita</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/preciousvita-1730272" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1730273">
                 <h3>Afghan Village</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -22309,18 +22261,6 @@
 </div>
 
                 <a href="/region-west-midlands/it-life-journey-limited-1730278" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1730281">
-                <h3>Sam’s Little Bakery</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/sams-little-bakery-1730281" class="details-link">
                   More
                 </a>
               </div>
@@ -23272,18 +23212,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1760651">
-                <h3>Mac ‘n’ Jacs</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/mac-n-jacs-1760651" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1760652">
                 <h3>Family Mart</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -23389,18 +23317,6 @@
 </div>
 
                 <a href="/region-west-midlands/ocs-group-uk-ltd-1762624" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1762629">
-                <h3>Marnies Treats</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/marnies-treats-1762629" class="details-link">
                   More
                 </a>
               </div>
@@ -24723,18 +24639,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1804461">
-                <h3>Adda Catering Ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Charlies 391-397 Coventry Fruit And Vegetable Wholesale Market Swan Lane</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV2 4QN</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/adda-catering-ltd-1804461" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1804464">
                 <h3>Nim&#39;s superstore</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -24792,18 +24696,6 @@
 </div>
 
                 <a href="/region-west-midlands/gains-coventry-1806660" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1806663">
-                <h3>Urban Diner &amp; Dessert</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>21 The Butts</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 3GJ</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/urban-diner-dessert-1806663" class="details-link">
                   More
                 </a>
               </div>
@@ -25263,18 +25155,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1815233">
-                <h3>Ootrac Ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>233 Walsgrave Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV2 4HH</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/ootrac-ltd-1815233" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1815234">
                 <h3>Howes Primary School Wraparound</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -25443,14 +25323,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1822499">
-                <h3>Crafted Catering</h3>
+                <h3>Amys Kitchen</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-west-midlands/crafted-catering-1822499" class="details-link">
+                <a href="/region-west-midlands/amys-kitchen-1822499" class="details-link">
                   More
                 </a>
               </div>
@@ -25943,18 +25823,6 @@
 </div>
 
                 <a href="/region-west-midlands/lumpia-bucket-1833725" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1833727">
-                <h3>Coventry Girls’ Cricket Club</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Bablake School Hollyfast Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 2NB</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/coventry-girls-cricket-club-1833727" class="details-link">
                   More
                 </a>
               </div>
@@ -26654,18 +26522,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1849491">
-                <h3>Elevate performance academy</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>106 Forfield Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 1FS</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/elevate-performance-academy-1849491" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1849495">
                 <h3>WINGSTOP UK</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -26807,18 +26663,6 @@
 </div>
 
                 <a href="/region-west-midlands/flame-ice-also-ta-greek-twist-1854613" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1854615">
-                <h3>Claire&#39;s</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Claire's Accessories 48 Broadgate</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 1NF</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/claires-1854615" class="details-link">
                   More
                 </a>
               </div>
@@ -27902,18 +27746,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1871297">
-                <h3>PicKinHub</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/pickinhub-1871297" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1871298">
                 <h3>Apostolic Faith Mission Ltd</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -28127,18 +27959,6 @@
 </div>
 
                 <a href="/region-west-midlands/spice-journey-international-1875654" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1875655">
-                <h3>SNACKERZ</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Siskin Drive</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV3 4PW</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/snackerz-1875655" class="details-link">
                   More
                 </a>
               </div>
@@ -28730,18 +28550,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1887863">
-                <h3>Yasmin’s Kitchen</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/yasmins-kitchen-1887863" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1887865">
                 <h3>Good Man</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -29126,18 +28934,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1892285">
-                <h3>Moments2envy Ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>42 Cotswold Drive</span><br>          <span>Finham</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV3 6EY</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/moments2envy-ltd-1892285" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1892286">
                 <h3>ClubsComplete Ltd at Seva School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -29171,18 +28967,6 @@
 </div>
 
                 <a href="/region-west-midlands/spud-1892291" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1892295">
-                <h3>VegHot Tiffin</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/veghot-tiffin-1892295" class="details-link">
                   More
                 </a>
               </div>
@@ -30482,18 +30266,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1909365">
-                <h3>SL Foods</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/sl-foods-1909365" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1909366">
                 <h3>Chickaros Coventry LTD</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -30503,18 +30275,6 @@
 </div>
 
                 <a href="/region-west-midlands/chickaros-coventry-ltd-1909366" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1909367">
-                <h3>Holly’s Sourdough Kitchen</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/hollys-sourdough-kitchen-1909367" class="details-link">
                   More
                 </a>
               </div>
@@ -30707,18 +30467,6 @@
 </div>
 
                 <a href="/region-west-midlands/subway-1913133" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1913134">
-                <h3>Forum Fish Bar and Pizza</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>292 Walsgrave Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV2 4BL</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/forum-fish-bar-and-pizza-1913134" class="details-link">
                   More
                 </a>
               </div>
@@ -31235,18 +30983,6 @@
 </div>
 
                 <a href="/region-west-midlands/pricy-kitchen-also-ta-darlings-kitchen-1921152" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1921153">
-                <h3>ROUMANIAN FAST FOOD LTD</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/roumanian-fast-food-ltd-1921153" class="details-link">
                   More
                 </a>
               </div>
@@ -32450,18 +32186,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1941854">
-                <h3>Muddy Puddles Home Nursery</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>8 Glentworth Avenue</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 2HW</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/muddy-puddles-home-nursery-1941854" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1941855">
                 <h3>ASOCA</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -33494,18 +33218,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1963942">
-                <h3>Bakes by Misty</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/bakes-by-misty-1963942" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1963943">
                 <h3>Shelly B Bakes</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -33803,18 +33515,6 @@
 </div>
 
                 <a href="/region-west-midlands/pepperlicious-1968562" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1968564">
-                <h3>Impact Food Group trading as Dolce @ Foxford Community School</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/impact-food-group-trading-as-dolce-foxford-community-school-1968564" class="details-link">
                   More
                 </a>
               </div>
@@ -35810,18 +35510,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2013149">
-                <h3>Zara Cafe and Restaurant</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/zara-cafe-and-restaurant-2013149" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2013150">
                 <h3>Chicken Cottage Coventry</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -35991,14 +35679,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="2016551">
-                <h3>DOUGH N DOSA LTD</h3>
+                <h3>Pizza Vs Dosa LTD</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>21 Gloucester Street</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 3BZ</span>
   </address>
 </div>
 
-                <a href="/region-west-midlands/dough-n-dosa-ltd-2016551" class="details-link">
+                <a href="/region-west-midlands/pizza-vs-dosa-ltd-2016551" class="details-link">
                   More
                 </a>
               </div>
@@ -36455,6 +36143,198 @@
 </div>
 
                 <a href="/region-west-midlands/farmhouse-deli-2021425" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023286">
+                <h3>Kuksian</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>20 Valley Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV2 3JB</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/kuksian-2023286" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023287">
+                <h3>Jumbo house</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Unicorn Avenue</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV5 7GH</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/jumbo-house-2023287" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023288">
+                <h3>Tara</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/tara-2023288" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023289">
+                <h3>Ivy Naturale LLP</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/ivy-naturale-llp-2023289" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023290">
+                <h3>Crust and Kin</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/crust-and-kin-2023290" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023291">
+                <h3>Star meat</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/star-meat-2023291" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023292">
+                <h3>KAHLAN CAFE</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>172 Lockhurst Lane</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 5NY</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/kahlan-cafe-2023292" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023293">
+                <h3>Flame Grill &amp; Juice Centre</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>72 Walsgrave Road</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV2 4EB</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/flame-grill-juice-centre-2023293" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023294">
+                <h3>COFFEE RULES</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>CODE Student Building Fairfax Street</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 5RQ</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/coffee-rules-2023294" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023295">
+                <h3>Pan &amp; Bun</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>485 Beake Avenue</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV6 2HT</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/pan-bun-2023295" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023296">
+                <h3>Hiwnet Bar and Restaurant</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>11-15 Raglan Street</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 5QF</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/hiwnet-bar-and-restaurant-2023296" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023297">
+                <h3>kyles cafe</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>209 Torrington Avenue</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV4 9AP</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/kyles-cafe-2023297" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023299">
+                <h3>St Anne’s Church</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/st-annes-church-2023299" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023300">
+                <h3>Longford fish and chips ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/longford-fish-and-chips-ltd-2023300" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023301">
+                <h3>Code Natura</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>9 Spon Street</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 3BA</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/code-natura-2023301" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023302">
+                <h3>CODE NATURA</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Spon Street</span><br>          <span>Coventry</span><br>        <span itemprop="postalCode">CV1 3BA</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/code-natura-2023302" class="details-link">
                   More
                 </a>
               </div>

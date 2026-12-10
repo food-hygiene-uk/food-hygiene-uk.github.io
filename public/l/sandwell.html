@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -12894,7 +12894,7 @@
                 <h3>Megan&#39;s Vegan Pick &#39;N&#39; Mix</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span> 106 Queens Drive</span><br>          <span>Rowley Regis</span><br>        <span itemprop="postalCode">B65 9JJ</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -13451,18 +13451,6 @@
 </div>
 
                 <a href="/region-west-midlands/new-midland-catering-1076450" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1078022">
-                <h3>Ian Smith Group</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span> 205 Great Bridge Street</span><br>          <span>West Bromwich</span><br>        <span itemprop="postalCode">B70 0DJ</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/ian-smith-group-1078022" class="details-link">
                   More
                 </a>
               </div>
@@ -22491,14 +22479,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1764913">
-                <h3>Desi Delights</h3>
+                <h3>Masala &amp; Soul</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-west-midlands/desi-delights-1764913" class="details-link">
+                <a href="/region-west-midlands/masala-soul-1764913" class="details-link">
                   More
                 </a>
               </div>
@@ -28010,18 +27998,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1907186">
-                <h3>Taste of The Gambia</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/taste-of-the-gambia-1907186" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1907187">
                 <h3>Ice N Cream</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -30035,18 +30011,6 @@
 </div>
 
                 <a href="/region-west-midlands/sklep-europa-1961995" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1961997">
-                <h3>Takko ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/takko-ltd-1961997" class="details-link">
                   More
                 </a>
               </div>
@@ -33635,6 +33599,30 @@
 </div>
 
                 <a href="/region-west-midlands/golu-da-dhaba-2021704" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023311">
+                <h3>Black Jack&#39;s Desserts</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>59  High Street</span><br>          <span>Rowley Regis</span><br>        <span itemprop="postalCode">B65 0EH</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/black-jacks-desserts-2023311" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023312">
+                <h3>FLK Edibles Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>20  Vicarage Street</span><br>          <span>Oldbury</span><br>        <span itemprop="postalCode">B68 8HQ</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/flk-edibles-ltd-2023312" class="details-link">
                   More
                 </a>
               </div>

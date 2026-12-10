@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -6134,6 +6134,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="520182">
+                <h3>Jinli Chinese Restaurant</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Jinli Chinese Restaurant</span><br>          <span>91 Pield Heath Road</span><br>          <span>Uxbridge</span><br>        <span itemprop="postalCode">UB8 3NJ</span>
+  </address>
+</div>
+
+                <a href="/region-london/jinli-chinese-restaurant-520182" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="520184">
                 <h3>Burrage &amp; Sons Bakery</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -6479,6 +6491,18 @@
 </div>
 
                 <a href="/region-london/zabka-london-520252" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="520253">
+                <h3>Hot Spot</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>308-310 High Street</span><br>          <span>Harlington</span><br>        <span itemprop="postalCode">UB3 5DU</span>
+  </address>
+</div>
+
+                <a href="/region-london/hot-spot-520253" class="details-link">
                   More
                 </a>
               </div>
@@ -8198,18 +8222,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="530275">
-                <h3>Hot Box Chicken</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>98 Cowley Road</span><br>          <span>Uxbridge</span><br>        <span itemprop="postalCode">UB8 2LX</span>
-  </address>
-</div>
-
-                <a href="/region-london/hot-box-chicken-530275" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="530286">
                 <h3>Rooster&#39;s Spot</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -9733,18 +9745,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="726474">
-                <h3>S. Fish Market</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>532-534 Uxbridge Road</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB4 0SA</span>
-  </address>
-</div>
-
-                <a href="/region-london/s-fish-market-726474" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="726475">
                 <h3>Pret A Manger (Store No 0287)</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -11004,14 +11004,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1012583">
-                <h3>TheWholesaleHub</h3>
+                <h3>Right Price / The Wholesale Hub</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>Unit C Crosspoint Distribution Park</span><br>          <span>Swallowfield Way</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB3 1DQ</span>
   </address>
 </div>
 
-                <a href="/region-london/thewholesalehub-1012583" class="details-link">
+                <a href="/region-london/right-price-the-wholesale-hub-1012583" class="details-link">
                   More
                 </a>
               </div>
@@ -16426,18 +16426,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1607804">
-                <h3>Keke and Koko</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>5 High Road</span><br>          <span>Ickenham</span><br>        <span itemprop="postalCode">UB10 8LE</span>
-  </address>
-</div>
-
-                <a href="/region-london/keke-and-koko-1607804" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1607805">
                 <h3>Wahidy Dry Fruits</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -19678,18 +19666,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1777516">
-                <h3>Doner Delight</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1290 Uxbridge Road</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB4 8JG</span>
-  </address>
-</div>
-
-                <a href="/region-london/doner-delight-1777516" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1777518">
                 <h3>St Mary&#39;s Catholic Primary School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -19807,18 +19783,6 @@
 </div>
 
                 <a href="/region-london/mr-m-egg-1782444" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1782445">
-                <h3>Zain Butt Halal Meat Ltd</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>674 Uxbridge Road</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB4 0RY</span>
-  </address>
-</div>
-
-                <a href="/region-london/zain-butt-halal-meat-ltd-1782445" class="details-link">
                   More
                 </a>
               </div>
@@ -21247,18 +21211,6 @@
 </div>
 
                 <a href="/region-london/st-swithun-wells-rc-primary-school-1836229" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1836230">
-                <h3>Jasmine lounge</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>163 Field End Road</span><br>          <span>Eastcote</span><br>        <span itemprop="postalCode">HA5 1QL</span>
-  </address>
-</div>
-
-                <a href="/region-london/jasmine-lounge-1836230" class="details-link">
                   More
                 </a>
               </div>
@@ -25390,18 +25342,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1978874">
-                <h3>Blooming Tastebuds Limited</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-london/blooming-tastebuds-limited-1978874" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1978875">
                 <h3>Doner Delight</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -25919,14 +25859,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1989210">
-                <h3>Sisi Bar &amp; Kitchen (open 26 Oct 26)</h3>
+                <h3>Sisi Bar &amp; Kitchen</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>163 Field End Road</span><br>          <span>Eastcote</span><br>        <span itemprop="postalCode">HA5 1QL</span>
   </address>
 </div>
 
-                <a href="/region-london/sisi-bar-kitchen-open-26-oct-26-1989210" class="details-link">
+                <a href="/region-london/sisi-bar-kitchen-1989210" class="details-link">
                   More
                 </a>
               </div>
@@ -26231,14 +26171,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1992984">
-                <h3>Hajveri Kebab &amp; Grill</h3>
+                <h3>Hajveri Kebab &amp; Grill / Kebabish Hayes</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>906 Uxbridge Road</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB4 0RW</span>
   </address>
 </div>
 
-                <a href="/region-london/hajveri-kebab-grill-1992984" class="details-link">
+                <a href="/region-london/hajveri-kebab-grill-kebabish-hayes-1992984" class="details-link">
                   More
                 </a>
               </div>
@@ -26567,10 +26507,10 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="2001160">
-                <h3>OH BABU EASTCOTE</h3>
+                <h3>Oh Babu Eastcote</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>101 Field End Road</span><br>          <span>Ruislip</span><br>        <span itemprop="postalCode">HA5 1QG</span>
+          <span>97 Field End Road</span><br>          <span>Ruislip</span><br>        <span itemprop="postalCode">HA5 1QG</span>
   </address>
 </div>
 
@@ -27127,6 +27067,90 @@
 </div>
 
                 <a href="/region-london/beans-and-bowls-2020210" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021322">
+                <h3>Fortnum &amp; Mason</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>London Heathrow Airport</span><br>          <span>Terminal 2 the Queens Terminal</span><br>          <span>Hounslow</span><br>        <span itemprop="postalCode">TW6 1EW</span>
+  </address>
+</div>
+
+                <a href="/region-london/fortnum-mason-2021322" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021323">
+                <h3>Jill M Jones</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Unit 13 Abenglen Industrial Estate</span><br>          <span>Betam Road</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB3 1SS</span>
+  </address>
+</div>
+
+                <a href="/region-london/jill-m-jones-2021323" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021324">
+                <h3>RS Ahuja LTD</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>18 Adler Industrial Estate</span><br>          <span>Betam Road</span><br>          <span>Hayes</span><br>        <span itemprop="postalCode">UB3 1ST</span>
+  </address>
+</div>
+
+                <a href="/region-london/rs-ahuja-ltd-2021324" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021325">
+                <h3>taste of delhi</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>131 High Street</span><br>          <span>Yiewsley</span><br>        <span itemprop="postalCode">UB7 7QL</span>
+  </address>
+</div>
+
+                <a href="/region-london/taste-of-delhi-2021325" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021326">
+                <h3>UXBRIDGE FOOD CENTRE</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>148 High Street</span><br>          <span>Uxbridge</span><br>        <span itemprop="postalCode">UB8 1JY</span>
+  </address>
+</div>
+
+                <a href="/region-london/uxbridge-food-centre-2021326" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2021327">
+                <h3>Juicemina</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Kiosk The Chimes Shopping Centre</span><br>          <span>High Street</span><br>          <span>Uxbridge</span><br>        <span itemprop="postalCode">UB8 1GA</span>
+  </address>
+</div>
+
+                <a href="/region-london/juicemina-2021327" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2022997">
+                <h3>Infinity Bites</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-london/infinity-bites-2022997" class="details-link">
                   More
                 </a>
               </div>

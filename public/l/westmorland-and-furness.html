@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -10320,14 +10320,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="306867">
-                <h3>Tufton Arms Hotel</h3>
+                <h3>Tufton Arms Restaurant</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>Boroughgate</span><br>          <span>Appleby-In-Westmorland</span><br>        <span itemprop="postalCode">CA16 6XA</span>
   </address>
 </div>
 
-                <a href="/region-north-west/tufton-arms-hotel-306867" class="details-link">
+                <a href="/region-north-west/tufton-arms-restaurant-306867" class="details-link">
                   More
                 </a>
               </div>
@@ -10340,6 +10340,18 @@
 </div>
 
                 <a href="/region-north-west/cross-keys-inn-306868" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="306869">
+                <h3>The White Horse Inn</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Kings Meaburn</span><br>          <span>Penrith</span><br>        <span itemprop="postalCode">CA10 3BU</span>
+  </address>
+</div>
+
+                <a href="/region-north-west/the-white-horse-inn-306869" class="details-link">
                   More
                 </a>
               </div>
@@ -36413,14 +36425,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1984777">
-                <h3>North Fire Pizza</h3>
+                <h3>North Fire Ltd</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-north-west/north-fire-pizza-1984777" class="details-link">
+                <a href="/region-north-west/north-fire-ltd-1984777" class="details-link">
                   More
                 </a>
               </div>
@@ -37585,6 +37597,18 @@
 </div>
 
                 <a href="/region-north-west/quaysiders-club-limited-2020034" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023304">
+                <h3>M Bowman</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-west/m-bowman-2023304" class="details-link">
                   More
                 </a>
               </div>

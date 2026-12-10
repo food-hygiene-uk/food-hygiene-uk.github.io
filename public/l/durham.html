@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -6386,14 +6386,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="303469">
-                <h3>Londis</h3>
+                <h3>Neighbours&#39; Stop - Coxhoe Convenience Store and Post Office</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>PHOENIX HOUSE THE AVENUE</span><br>          <span>COXHOE</span><br>        <span itemprop="postalCode">DH6 4AH</span>
   </address>
 </div>
 
-                <a href="/region-north-east/londis-303469" class="details-link">
+                <a href="/region-north-east/neighbours-stop-coxhoe-convenience-store-and-post-office-303469" class="details-link">
                   More
                 </a>
               </div>
@@ -7678,18 +7678,6 @@
 </div>
 
                 <a href="/region-north-east/expressos-303953" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="303960">
-                <h3>Sweet Sally Cinnamon</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/sweet-sally-cinnamon-303960" class="details-link">
                   More
                 </a>
               </div>
@@ -9084,18 +9072,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="304518">
-                <h3>The Brown Horse Hotel</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>BROWN HORSE INN</span><br>          <span>HIGH STOOP</span><br>        <span itemprop="postalCode">DL13 4HJ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-brown-horse-hotel-304518" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="304521">
                 <h3>Duke Of York Inn</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -10212,6 +10188,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="304834">
+                <h3>Sainsbury&#39;s</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>SAINSBURY'S BISHOP AUCKLAND TRADE PARK</span><br>          <span>ST HELEN AUCKLAND</span><br>        <span itemprop="postalCode">DL14 9AE</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/sainsburys-304834" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="304835">
                 <h3>Sedgefield Social Club</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -10932,18 +10920,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="305018">
-                <h3>The Co-Operative Food</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>17 HORSEMARKET</span><br>          <span>BARNARD CASTLE</span><br>        <span itemprop="postalCode">DL12 8LY</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-co-operative-food-305018" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="305021">
                 <h3>The Co-Operative Food</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -11377,7 +11353,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="305172">
-                <h3>The old Officials Club</h3>
+                <h3>The Old Officials Club</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>34 SECOND STREET</span><br>          <span>HORDEN</span><br>        <span itemprop="postalCode">SR8 4DU</span>
@@ -11896,7 +11872,7 @@
                 <h3>Best One - Dave&#39;s Convenience Store</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>26 QUEEN ALEXANDRA ROAD</span><br>          <span>DAWDON</span><br>        <span itemprop="postalCode">SR7 7QZ</span>
+          <span>24-26 QUEEN ALEXANDRA ROAD</span><br>          <span>DAWDON</span><br>        <span itemprop="postalCode">SR7 7QZ</span>
   </address>
 </div>
 
@@ -11932,7 +11908,7 @@
                 <h3>Geordies Pizzeria</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>STRAWBERRY CYCLES WARREN SQUARE</span><br>          <span>HORDEN</span><br>        <span itemprop="postalCode">SR8 4JE</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -12729,18 +12705,6 @@
 </div>
 
                 <a href="/region-north-east/chisholm-bookmakers-405973" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="405976">
-                <h3>Bellamys</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>18 NEWMARKET STREET</span><br>          <span>CONSETT</span><br>        <span itemprop="postalCode">DH8 5LQ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/bellamys-405976" class="details-link">
                   More
                 </a>
               </div>
@@ -14188,7 +14152,7 @@
                 <h3>The Forresters Hotel</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
+          <span>52-53 MARKET PLACE</span><br>          <span>MIDDLETON-IN-TEESDALE</span><br>        <span itemprop="postalCode">DL12 0QH</span>
   </address>
 </div>
 
@@ -14668,7 +14632,7 @@
                 <h3>The Top House</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>MANAGERS FLAT TOP HOUSE 63 FRONT STREET WEST</span><br>          <span>WINGATE</span><br>        <span itemprop="postalCode">TS28 5AA</span>
+          <span>63 FRONT STREET WEST</span><br>          <span>WINGATE</span><br>        <span itemprop="postalCode">TS28 5AA</span>
   </address>
 </div>
 
@@ -17355,7 +17319,7 @@
                 <h3>Easington Social Welfare Centre</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
+          <span>EASINGTON SOCIAL WELFARE CENTRE SEASIDE LANE SOUTH BACK</span><br>          <span>EASINGTON COLLIERY</span><br>        <span itemprop="postalCode">SR8 3PL</span>
   </address>
 </div>
 
@@ -19415,18 +19379,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="866144">
-                <h3>Osmany Curry Out</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>19 FRONT STREET</span><br>          <span>ANNFIELD PLAIN</span><br>        <span itemprop="postalCode">DH9 7SY</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/osmany-curry-out-866144" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="866146">
                 <h3>Fat Hippo Durham</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -21443,6 +21395,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="1014541">
+                <h3>Cakes &#39;N&#39; Bakes Cafe</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>UNIT 2 ESH WINNING INDUSTRIAL ESTATE</span><br>          <span>ESH WINNING</span><br>        <span itemprop="postalCode">DH7 9PT</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/cakes-n-bakes-cafe-1014541" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="1014542">
                 <h3>Harry&#39;s Fish and Chips</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -22832,6 +22796,18 @@
 </div>
 
                 <a href="/region-north-east/dominos-pizza-1069610" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1069615">
+                <h3>Parkside Sports Bar</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/parkside-sports-bar-1069615" class="details-link">
                   More
                 </a>
               </div>
@@ -24731,14 +24707,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1181315">
-                <h3>Remo</h3>
+                <h3>Remo Lounge</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>9 THE RIVERWALK MILLBURNGATE</span><br>          <span>DURHAM</span><br>        <span itemprop="postalCode">DH1 4SL</span>
   </address>
 </div>
 
-                <a href="/region-north-east/remo-1181315" class="details-link">
+                <a href="/region-north-east/remo-lounge-1181315" class="details-link">
                   More
                 </a>
               </div>
@@ -27190,6 +27166,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="1282779">
+                <h3>Pelton Fell Community Centre</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/pelton-fell-community-centre-1282779" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="1282782">
                 <h3>Hett Village Hall</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -28234,18 +28222,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1358226">
-                <h3>Bev&#39;s Cakeaway</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/bevs-cakeaway-1358226" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1358236">
                 <h3>3 Bank Top Cottage</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -28543,18 +28519,6 @@
 </div>
 
                 <a href="/region-north-east/mill-wood-beltie-beef-1368650" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1368657">
-                <h3>The Hive of Sedgefield</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>7 RECTORY ROW</span><br>          <span>SEDGEFIELD</span><br>        <span itemprop="postalCode">TS21 2BL</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-hive-of-sedgefield-1368657" class="details-link">
                   More
                 </a>
               </div>
@@ -31415,14 +31379,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1516551">
-                <h3>Best One - Gaba &amp; Sons</h3>
+                <h3>Premier Annfield Convenience Store</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>25-27 WEST ROAD</span><br>          <span>ANNFIELD PLAIN</span><br>        <span itemprop="postalCode">DH9 7XA</span>
   </address>
 </div>
 
-                <a href="/region-north-east/best-one-gaba-sons-1516551" class="details-link">
+                <a href="/region-north-east/premier-annfield-convenience-store-1516551" class="details-link">
                   More
                 </a>
               </div>
@@ -31742,7 +31706,7 @@
                 <h3>Mobile Wok Chinese Takeaway</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>UNITS 5 TO 6 KINGFISHER INDUSTRIAL ESTATE KINGFISHER INDUSTRIAL ESTATE</span><br>          <span>SEAHAM</span><br>        <span itemprop="postalCode">SR7 0AY</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -34990,18 +34954,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1578804">
-                <h3>4 Seasons Tree</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>52 NORTH ROAD</span><br>          <span>DURHAM</span><br>        <span itemprop="postalCode">DH1 4SF</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/4-seasons-tree-1578804" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1578805">
                 <h3>Dingsway Sushi</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -35030,7 +34982,7 @@
                 <h3>Aston Store Ltd</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>9 GRANVILLE TERRACE</span><br>          <span>WHEATLEY HILL</span><br>        <span itemprop="postalCode">DH6 3JQ</span>
+          <span>9-10 GRANVILLE TERRACE</span><br>          <span>WHEATLEY HILL</span><br>        <span itemprop="postalCode">DH6 3JQ</span>
   </address>
 </div>
 
@@ -35866,6 +35818,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="1604435">
+                <h3>Premier Store</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>170 FRONT STREET</span><br>          <span>CHESTER-LE-STREET</span><br>        <span itemprop="postalCode">DH3 3AZ</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/premier-store-1604435" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="1604437">
                 <h3>Half Moon</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -36283,6 +36247,18 @@
 </div>
 
                 <a href="/region-north-east/bloom-n-witches-1617289" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1620408">
+                <h3>Valley Nursery &amp; Kids Club</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/valley-nursery-kids-club-1620408" class="details-link">
                   More
                 </a>
               </div>
@@ -37723,18 +37699,6 @@
 </div>
 
                 <a href="/region-north-east/the-woodlands-1664647" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1664648">
-                <h3>All Saints Community Centre</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/all-saints-community-centre-1664648" class="details-link">
                   More
                 </a>
               </div>
@@ -40895,14 +40859,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1744167">
-                <h3>Potto Convenience Store</h3>
+                <h3>Premier - Potto Convenience Store</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
+          <span>POTTO STREET</span><br>          <span>SHOTTON COLLIERY</span><br>        <span itemprop="postalCode">DH6 2LA</span>
   </address>
 </div>
 
-                <a href="/region-north-east/potto-convenience-store-1744167" class="details-link">
+                <a href="/region-north-east/premier-potto-convenience-store-1744167" class="details-link">
                   More
                 </a>
               </div>
@@ -40915,18 +40879,6 @@
 </div>
 
                 <a href="/region-north-east/stana-cakes-1744172" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1745656">
-                <h3>Perfect Pizza</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>UNIT 6 BRIGHOUSE COURT</span><br>          <span>AYCLIFFE BUSINESS PARK</span><br>          <span>NEWTON AYCLIFFE</span><br>        <span itemprop="postalCode">DL5 6HZ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/perfect-pizza-1745656" class="details-link">
                   More
                 </a>
               </div>
@@ -40975,18 +40927,6 @@
 </div>
 
                 <a href="/region-north-east/the-barn-at-the-mill-1747991" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1747992">
-                <h3>Jo &amp; Go Flavour Wheels</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/jo-go-flavour-wheels-1747992" class="details-link">
                   More
                 </a>
               </div>
@@ -43426,18 +43366,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1798766">
-                <h3>The Snack Bar</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-snack-bar-1798766" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1798767">
                 <h3>United Travel Group</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -44374,18 +44302,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1810842">
-                <h3>The Han-Made Baker</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-han-made-baker-1810842" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1814822">
                 <h3>The Billet Mill Convenience Store</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -44615,7 +44531,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1836776">
-                <h3>MR FISH &amp; CHICKEN</h3>
+                <h3>Mr Fish &amp; Chicken</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>46 FRONT STREET</span><br>          <span>GRANGE VILLA</span><br>        <span itemprop="postalCode">DH2 3LL</span>
@@ -44918,7 +44834,7 @@
                 <h3>Natalie The Cake Lady</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 BANKSIDE</span><br>          <span>CASTLE EDEN</span><br>        <span itemprop="postalCode">TS27 4SF</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -44975,14 +44891,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1836844">
-                <h3>B&amp;M Retail Limited</h3>
+                <h3>B&amp;M</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-north-east/bm-retail-limited-1836844" class="details-link">
+                <a href="/region-north-east/bm-1836844" class="details-link">
                   More
                 </a>
               </div>
@@ -45829,7 +45745,7 @@
                 <h3>The Luxury Little Play Company</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>38 TOLMIE CLOSE</span><br>          <span>SPENNYMOOR</span><br>        <span itemprop="postalCode">DL16 6PG</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -45985,7 +45901,7 @@
                 <h3>Kejetia Afro Caribbean Food Shop</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>14 PEPPERCORN CLOSE</span><br>          <span>SHILDON</span><br>        <span itemprop="postalCode">DL4 2GP</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -47229,18 +47145,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1889632">
-                <h3>Tarboosh</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>UNIT 7 OLD CO OP BUILDINGS FRONT STREET</span><br>          <span>BURNOPFIELD</span><br>        <span itemprop="postalCode">NE16 6LX</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/tarboosh-1889632" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1889633">
                 <h3>Pasha Pizza</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -47266,7 +47170,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1889635">
-                <h3>SUBWAY</h3>
+                <h3>Subway</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>11 ELVET BRIDGE</span><br>          <span>DURHAM</span><br>        <span itemprop="postalCode">DH1 3AA</span>
@@ -47898,18 +47802,6 @@
 </div>
 
                 <a href="/region-north-east/bm-retail-1905028" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1905030">
-                <h3>Sarge&#39;s Bakes</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/sarges-bakes-1905030" class="details-link">
                   More
                 </a>
               </div>
@@ -49042,7 +48934,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1930187">
-                <h3>The coffee mobile catering unit</h3>
+                <h3>The Coffee Mobile Catering Unit</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
@@ -50158,7 +50050,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1944038">
-                <h3>Select &amp; save</h3>
+                <h3>Select &amp; Save</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>15 BLACKHILLS ROAD</span><br>          <span>HORDEN</span><br>        <span itemprop="postalCode">SR8 4LG</span>
@@ -50677,7 +50569,7 @@
                 <h3>JAO sell</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>33 PINE TREE CRESCENT</span><br>          <span>SHILDON</span><br>        <span itemprop="postalCode">DL4 2AU</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -50718,30 +50610,6 @@
 </div>
 
                 <a href="/region-north-east/mare-and-stone-1963181" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1963182">
-                <h3>The Sweet Edit</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-sweet-edit-1963182" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1963184">
-                <h3>FruttaMax UK</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/fruttamax-uk-1963184" class="details-link">
                   More
                 </a>
               </div>
@@ -50953,7 +50821,7 @@
                 <h3>Sweetmeats by SM</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 HOLMSIDE AVENUE</span><br>          <span>LANCHESTER</span><br>        <span itemprop="postalCode">DH7 0NB</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -52077,18 +51945,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1979356">
-                <h3>CustomerKnect</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>UNIT 6 ADMIRALTY WAY</span><br>          <span>SEAHAM</span><br>        <span itemprop="postalCode">SR7 7DN</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/customerknect-1979356" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1979357">
                 <h3>Performance prep</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -52293,18 +52149,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1985812">
-                <h3>The Court</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/the-court-1985812" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1985813">
                 <h3>South Moor Fish &amp; Chips</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -52441,7 +52285,7 @@
                 <h3>CMR Sourdough Bakery &amp; Catering</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
+          <span>John Street</span><br>          <span>Consett</span><br>          <span>United Kingdom</span><br>        <span itemprop="postalCode">DH8 5AS</span>
   </address>
 </div>
 
@@ -52837,7 +52681,7 @@
                 <h3>Pizza Oven 2</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>UNITS 5 TO 6 KINGFISHER INDUSTRIAL ESTATE KINGFISHER INDUSTRIAL ESTATE</span><br>          <span>SEAHAM</span><br>        <span itemprop="postalCode">SR7 0AY</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -53026,14 +52870,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1992220">
-                <h3>Asda Express PFS Forest Park (Formerly Forest Park Service Station)</h3>
+                <h3>Asda Express PFS Forest Park</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-north-east/asda-express-pfs-forest-park-formerly-forest-park-service-station-1992220" class="details-link">
+                <a href="/region-north-east/asda-express-pfs-forest-park-1992220" class="details-link">
                   More
                 </a>
               </div>
@@ -53373,18 +53217,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1992251">
-                <h3>Bidfood Durham</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>UNIT 1 ANGEL PARK</span><br>          <span>DRUM INDUSTRIAL ESTATE</span><br>          <span>CHESTER-LE-STREET</span><br>        <span itemprop="postalCode">DH2 1AQ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/bidfood-durham-1992251" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1992252">
                 <h3>Tia&#39;s Mexican</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -53509,7 +53341,7 @@
                 <h3>Garden Farm Hotel</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 CARLINGFORD ROAD</span><br>          <span>CHESTER-LE-STREET</span><br>        <span itemprop="postalCode">DH2 3EH</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -53629,7 +53461,7 @@
                 <h3>The Blue Note Music Bar</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>GROUND FLOOR 2 STATION ROAD</span><br>          <span>CONSETT</span><br>        <span itemprop="postalCode">DH8 5RL</span>
+          <span>CALAMITYS 2 STATION ROAD</span><br>          <span>CONSETT</span><br>        <span itemprop="postalCode">DH8 5RL</span>
   </address>
 </div>
 
@@ -53658,18 +53490,6 @@
 </div>
 
                 <a href="/region-north-east/go-local-1992276" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1992277">
-                <h3>Queens Head</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>27 FRONT STREET</span><br>          <span>FRAMWELLGATE MOOR</span><br>        <span itemprop="postalCode">DH1 5EE</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/queens-head-1992277" class="details-link">
                   More
                 </a>
               </div>
@@ -54262,14 +54082,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1992329">
-                <h3>Copeland Road Academy</h3>
+                <h3>Hunwick Academy</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-north-east/copeland-road-academy-1992329" class="details-link">
+                <a href="/region-north-east/hunwick-academy-1992329" class="details-link">
                   More
                 </a>
               </div>
@@ -54685,7 +54505,7 @@
                 <h3>Grange Pizza &amp; Fish Bar</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>FLAT 46 FRONT STREET</span><br>          <span>GRANGE VILLA</span><br>        <span itemprop="postalCode">DH2 3LL</span>
+          <span>46 FRONT STREET</span><br>          <span>GRANGE VILLA</span><br>        <span itemprop="postalCode">DH2 3LL</span>
   </address>
 </div>
 
@@ -54817,7 +54637,7 @@
                 <h3>Pelton Pizza, Fish and Chips</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>FLAT 46 FRONT STREET</span><br>          <span>GRANGE VILLA</span><br>        <span itemprop="postalCode">DH2 3LL</span>
+          <span>46 FRONT STREET</span><br>          <span>GRANGE VILLA</span><br>        <span itemprop="postalCode">DH2 3LL</span>
   </address>
 </div>
 
@@ -54898,10 +54718,10 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="2000996">
-                <h3>inspired futures</h3>
+                <h3>Inspired Futures</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
+          <span>CUSTOMISE IT NOW LITTLEBURN ROAD</span><br>          <span>LITTLEBURN INDUSTRIAL ESTATE</span><br>          <span>LANGLEY MOOR</span><br>        <span itemprop="postalCode">DH7 8JA</span>
   </address>
 </div>
 
@@ -54930,18 +54750,6 @@
 </div>
 
                 <a href="/region-north-east/castle-vape-2013278" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2013279">
-                <h3>Premier - Leeholme Stores</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>31 LEEHOLME ROAD</span><br>          <span>LEEHOLME</span><br>        <span itemprop="postalCode">DL14 8HL</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/premier-leeholme-stores-2013279" class="details-link">
                   More
                 </a>
               </div>
@@ -55165,7 +54973,7 @@
                 <h3>Brookwood Outdoors ltd</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>ushaw college college road Esh</span><br>          <span>Durham</span><br>          <span>United Kingdom</span><br>        <span itemprop="postalCode">DH7 9RH</span>
+          <span>USHAW COLLEGE COLLEGE ROAD</span><br>          <span>ESH</span><br>        <span itemprop="postalCode">DH7 9RH</span>
   </address>
 </div>
 
@@ -55258,7 +55066,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="2013307">
-                <h3>Lento by Ruhe.</h3>
+                <h3>Lento by Ruhe</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
@@ -55665,18 +55473,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2013341">
-                <h3>Gabriela&#39;s Bakery &amp; Treats</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/gabrielas-bakery-treats-2013341" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2013342">
                 <h3>The Sugar Hut</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -55698,18 +55494,6 @@
 </div>
 
                 <a href="/region-north-east/tecscala-afro-world-foods-2013343" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2018490">
-                <h3>Hopewood Academy @Horden</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/hopewood-academy-horden-2018490" class="details-link">
                   More
                 </a>
               </div>
@@ -55746,18 +55530,6 @@
 </div>
 
                 <a href="/region-north-east/corner-house-convenience-store-2018493" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="2018494">
-                <h3>Hong Kong Diner</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>23 SEYMOUR STREET</span><br>          <span>CONSETT</span><br>        <span itemprop="postalCode">DH8 5RJ</span>
-  </address>
-</div>
-
-                <a href="/region-north-east/hong-kong-diner-2018494" class="details-link">
                   More
                 </a>
               </div>
@@ -55809,18 +55581,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2018499">
-                <h3>Sainsburys Taste Cafe</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-north-east/sainsburys-taste-cafe-2018499" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2018500">
                 <h3>The Spice Lounge</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -55837,7 +55597,7 @@
                 <h3>Queens Head</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
+          <span>27 FRONT STREET</span><br>          <span>FRAMWELLGATE MOOR</span><br>        <span itemprop="postalCode">DH1 5EE</span>
   </address>
 </div>
 
@@ -55846,7 +55606,7 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="2018502">
-                <h3>Rachel frost</h3>
+                <h3>Rachel Frost</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
@@ -55894,14 +55654,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="2018506">
-                <h3>Greggs plc</h3>
+                <h3>Greggs</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>2 MORTON CRESCENT</span><br>          <span>FENCE HOUSES</span><br>        <span itemprop="postalCode">DH4 6AD</span>
+          <span>GREGGS MORTON CRESCENT</span><br>          <span>FENCE HOUSES</span><br>          <span>United Kingdom</span><br>        <span itemprop="postalCode">DH4 6AD</span>
   </address>
 </div>
 
-                <a href="/region-north-east/greggs-plc-2018506" class="details-link">
+                <a href="/region-north-east/greggs-2018506" class="details-link">
                   More
                 </a>
               </div>
@@ -56058,6 +55818,390 @@
 </div>
 
                 <a href="/region-north-east/chilli-ts-2018519" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023114">
+                <h3>Thoburns Fresh Produce ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/thoburns-fresh-produce-ltd-2023114" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023115">
+                <h3>Bellamys</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>18 NEWMARKET STREET</span><br>          <span>CONSETT</span><br>        <span itemprop="postalCode">DH8 5LQ</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/bellamys-2023115" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023116">
+                <h3>Cestrian Service Station</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>CESTRIAN SERVICE STATION ROPERY LANE</span><br>          <span>CHESTER-LE-STREET</span><br>        <span itemprop="postalCode">DH3 3AP</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/cestrian-service-station-2023116" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023117">
+                <h3>Romanas</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>15 MARKET STREET</span><br>          <span>FERRYHILL</span><br>        <span itemprop="postalCode">DL17 8JN</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/romanas-2023117" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023118">
+                <h3>Currys Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>UNIT 2 DURHAM CITY RETAIL PARK MCINTYRE WAY</span><br>          <span>GILESGATE MOOR</span><br>        <span itemprop="postalCode">DH1 2RP</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/currys-ltd-2023118" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023120">
+                <h3>Premier Hamsterley Convenience Store</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/premier-hamsterley-convenience-store-2023120" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023121">
+                <h3>Ronette Wellness Gifts</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/ronette-wellness-gifts-2023121" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023122">
+                <h3>Starshack</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/starshack-2023122" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023123">
+                <h3>LESONT</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/lesont-2023123" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023124">
+                <h3>The Boba Lounge</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>156A FRONT STREET</span><br>          <span>CHESTER-LE-STREET</span><br>        <span itemprop="postalCode">DH3 3AY</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/the-boba-lounge-2023124" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023125">
+                <h3>Parkside Coffee Shop</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/parkside-coffee-shop-2023125" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023126">
+                <h3>Perfect pizza</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>UNIT 6 BRIGHOUSE COURT</span><br>          <span>AYCLIFFE BUSINESS PARK</span><br>          <span>NEWTON AYCLIFFE</span><br>        <span itemprop="postalCode">DL5 6HZ</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/perfect-pizza-2023126" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023127">
+                <h3>Gold n Tan</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>72 HIGH STREET</span><br>          <span>WILLINGTON</span><br>        <span itemprop="postalCode">DL15 0PF</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/gold-n-tan-2023127" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023128">
+                <h3>Tarboosh</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>UNIT 7 OLD CO OP BUILDINGS FRONT STREET</span><br>          <span>BURNOPFIELD</span><br>        <span itemprop="postalCode">NE16 6LX</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/tarboosh-2023128" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023129">
+                <h3>The Court</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/the-court-2023129" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023130">
+                <h3>Etherley Cricket Club Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/etherley-cricket-club-ltd-2023130" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023131">
+                <h3>Ringside Recovery</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/ringside-recovery-2023131" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023132">
+                <h3>Bonnie&#39;s Bark Park</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>UNIT 7 WINGATE GRANGE INDUSTRIAL ESTATE</span><br>          <span>WINGATE</span><br>        <span itemprop="postalCode">TS28 5AH</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/bonnies-bark-park-2023132" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023133">
+                <h3>5th Element Jiu Jitsu Academy CIC</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>34 Front Street Framwellgate Moor</span><br>          <span>Durham</span><br>          <span>United Kingdom</span><br>        <span itemprop="postalCode">DH1 5EE</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/5th-element-jiu-jitsu-academy-cic-2023133" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023134">
+                <h3>So Sweet Events and Occasions</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>59 THE AVENUE</span><br>          <span>SEAHAM</span><br>        <span itemprop="postalCode">SR7 8NS</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/so-sweet-events-and-occasions-2023134" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023135">
+                <h3>UNHELE LTD</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/unhele-ltd-2023135" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023136">
+                <h3>Hope Wood Academy @ Horden</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/hope-wood-academy-horden-2023136" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023137">
+                <h3>The Plough Inn</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>PLOUGH INN FRONT STREET</span><br>          <span>HUTTON HENRY</span><br>        <span itemprop="postalCode">TS27 4RH</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/the-plough-inn-2023137" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023138">
+                <h3>Joanne&#39;s Cheesecakes</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/joannes-cheesecakes-2023138" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023139">
+                <h3>The Gilesgate Moor Hotel</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>GILESGATE MOOR HOTEL TEASDALE TERRACE</span><br>          <span>DRAGONVILLE</span><br>        <span itemprop="postalCode">DH1 2RN</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/the-gilesgate-moor-hotel-2023139" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023140">
+                <h3>NMN Bio Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>THE FULFILMENT EXPERTS LTD  3 COOK WAY</span><br>          <span>NORTH WEST INDUSTRIAL ESTATE</span><br>          <span>PETERLEE</span><br>          <span>United Kingdom</span><br>        <span itemprop="postalCode">SR8 2HY</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/nmn-bio-ltd-2023140" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023141">
+                <h3>Wolsingham Steelworks</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/wolsingham-steelworks-2023141" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023142">
+                <h3>Derwent Arms</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/derwent-arms-2023142" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023143">
+                <h3>NOONO</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/noono-2023143" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023144">
+                <h3>Hong Kong Diner</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>23 SEYMOUR STREET</span><br>          <span>CONSETT</span><br>        <span itemprop="postalCode">DH8 5RJ</span>
+  </address>
+</div>
+
+                <a href="/region-north-east/hong-kong-diner-2023144" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023145">
+                <h3>Little Puffin&#39;s Pantry</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/little-puffins-pantry-2023145" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023146">
+                <h3>Travellers Rest</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-north-east/travellers-rest-2023146" class="details-link">
                   More
                 </a>
               </div>

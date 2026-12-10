@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -243,14 +243,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="41380">
-                <h3>The Parlour Resturant &amp; Origins Patisserie Cafe @ Sanders Garden Centr</h3>
+                <h3>The Parlour Restaurant &amp; Origins Patisserie Cafe @ Sanders Garden</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>Sanders Garden Centre</span><br>          <span>Bristol Road</span><br>          <span>Brent Knoll</span><br>        <span itemprop="postalCode">TA9 4HJ</span>
   </address>
 </div>
 
-                <a href="/region-south-west/the-parlour-resturant-origins-patisserie-cafe-sanders-garden-centr-41380" class="details-link">
+                <a href="/region-south-west/the-parlour-restaurant-origins-patisserie-cafe-sanders-garden-41380" class="details-link">
                   More
                 </a>
               </div>
@@ -1226,6 +1226,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="51456">
+                <h3>White Post Nursery</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>White Post</span><br>          <span>Langford Budville</span><br>          <span>Wellington</span><br>        <span itemprop="postalCode">TA21 0RW</span>
+  </address>
+</div>
+
+                <a href="/region-south-west/white-post-nursery-51456" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="51481">
                 <h3>The Maypole Inn</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -1626,7 +1638,7 @@
                 <h3>Comeytrowe Under Fives Pre-School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Comeytrowe Centre</span><br>          <span>Pitts Close</span><br>          <span>Taunton</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">TA1 4TY</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -3182,14 +3194,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="75216">
-                <h3>Ash CE VC Primary School</h3>
+                <h3>Ash C of E Primary School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>Main Street</span><br>          <span>Ash</span><br>          <span>Martock Somerset</span><br>        <span itemprop="postalCode">TA12 6NS</span>
   </address>
 </div>
 
-                <a href="/region-south-west/ash-ce-vc-primary-school-75216" class="details-link">
+                <a href="/region-south-west/ash-c-of-e-primary-school-75216" class="details-link">
                   More
                 </a>
               </div>
@@ -11806,18 +11818,6 @@
 </div>
 
                 <a href="/region-south-west/wincanton-post-office-114545" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="114556">
-                <h3>The Bear Inn</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>12 Market Place</span><br>          <span>Wincanton</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">BA9 9LP</span>
-  </address>
-</div>
-
-                <a href="/region-south-west/the-bear-inn-114556" class="details-link">
                   More
                 </a>
               </div>
@@ -22609,18 +22609,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="624225">
-                <h3>Wellington Tandoori Restaurant</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>32 High Street</span><br>          <span>Wellington</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">TA21 8RA</span>
-  </address>
-</div>
-
-                <a href="/region-south-west/wellington-tandoori-restaurant-624225" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="624226">
                 <h3>Sainsbury&#39;s Petrol Station (Food)</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -33133,18 +33121,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1401402">
-                <h3>Ginny Rideout Consultant for The 1:1 Diet</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-south-west/ginny-rideout-consultant-for-the-11-diet-1401402" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1401403">
                 <h3>Jardox Ltd</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -34246,6 +34222,18 @@
 </div>
 
                 <a href="/region-south-west/bae-yeovil-1486941" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="1486942">
+                <h3>The Newt In Somerset</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/the-newt-in-somerset-1486942" class="details-link">
                   More
                 </a>
               </div>
@@ -54234,18 +54222,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1799071">
-                <h3>Yonder Takeaway at Chard Junction</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>The Old Woodshed</span><br>          <span>Chard Junction Quarry Road</span><br>          <span>Tatworth</span><br>          <span>Chard</span><br>        <span itemprop="postalCode">TA20 4QR</span>
-  </address>
-</div>
-
-                <a href="/region-south-west/yonder-takeaway-at-chard-junction-1799071" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1799073">
                 <h3>Manning&#39;s Health Shots</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -54891,18 +54867,6 @@
 </div>
 
                 <a href="/region-south-west/premier-ilminster-1804965" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1804966">
-                <h3>The Spot</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-south-west/the-spot-1804966" class="details-link">
                   More
                 </a>
               </div>
@@ -68684,18 +68648,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1937846">
-                <h3>Best Food Logistics</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-south-west/best-food-logistics-1937846" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1939619">
                 <h3>Homemade With Love By Sue</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -69797,18 +69749,6 @@
 </div>
 
                 <a href="/region-south-west/many-hands-brew-co-ltd-1956832" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1956833">
-                <h3>Street Food</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-south-west/street-food-1956833" class="details-link">
                   More
                 </a>
               </div>
@@ -72032,14 +71972,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1988139">
-                <h3>Sunny Sips/Sunny Sips &amp; Treats</h3>
+                <h3>Layered Delights</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
       <div>No address information available</div>
   </address>
 </div>
 
-                <a href="/region-south-west/sunny-sipssunny-sips-treats-1988139" class="details-link">
+                <a href="/region-south-west/layered-delights-1988139" class="details-link">
                   More
                 </a>
               </div>
@@ -74250,15 +74190,171 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2019332">
-                <h3>The Gaming Forge</h3>
+<hr>              <div class="establishment" data-establishment-id="2023209">
+                <h3>Viceroy Indian Restaurant and Takeaway</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>The Cottage</span><br>          <span>Bath Street</span><br>          <span>Cheddar</span><br>        <span itemprop="postalCode">BS27 3AA</span>
+          <span>12 Market Place</span><br>          <span>Wincanton</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">BA9 9LP</span>
   </address>
 </div>
 
-                <a href="/region-south-west/the-gaming-forge-2019332" class="details-link">
+                <a href="/region-south-west/viceroy-indian-restaurant-and-takeaway-2023209" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023210">
+                <h3>StarBarks (South Cheriton) Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/starbarks-south-cheriton-ltd-2023210" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023211">
+                <h3>OJs Coffee Co.</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/ojs-coffee-co-2023211" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023212">
+                <h3>Dolce momento</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/dolce-momento-2023212" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023213">
+                <h3>Sweet Stash</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/sweet-stash-2023213" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023214">
+                <h3>the_clearout_edit</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/theclearoutedit-2023214" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023239">
+                <h3>St. John and St. Francis Church School Wraparound Club</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/st-john-and-st-francis-church-school-wraparound-club-2023239" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023240">
+                <h3>Little Adventureland</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/little-adventureland-2023240" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023241">
+                <h3>Whiteboy Sushi/Whiteboy Sushi Catering</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/whiteboy-sushiwhiteboy-sushi-catering-2023241" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023242">
+                <h3>Swallows</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/swallows-2023242" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023243">
+                <h3>Cantinho das Mercearias</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-south-west/cantinho-das-mercearias-2023243" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023277">
+                <h3>Simonsbath House</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Simonsbath House Hotel</span><br>          <span>Exford</span><br>          <span>Minehead</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">TA24 7SH</span>
+  </address>
+</div>
+
+                <a href="/region-south-west/simonsbath-house-2023277" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023278">
+                <h3>Minehead Middle School</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>Ponsford Road</span><br>          <span>Minehead</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">TA24 5RH</span>
+  </address>
+</div>
+
+                <a href="/region-south-west/minehead-middle-school-2023278" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023279">
+                <h3>The Three Bears Nursery</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>West Somerset House</span><br>          <span>Killick Way</span><br>          <span>Williton</span><br>          <span>Somerset</span><br>        <span itemprop="postalCode">TA4 4QA</span>
+  </address>
+</div>
+
+                <a href="/region-south-west/the-three-bears-nursery-2023279" class="details-link">
                   More
                 </a>
               </div>

@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -335,18 +335,6 @@
 </div>
 
                 <a href="/region-east-midlands/asda-cafe-39711" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="39777">
-                <h3>The Castle Restaurant/Cafe</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>5 The Borough</span><br>          <span>Hinckley</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE10 1NL</span>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/the-castle-restaurantcafe-39777" class="details-link">
                   More
                 </a>
               </div>
@@ -1262,18 +1250,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="108846">
-                <h3>Twycross House School</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>1 Main Road</span><br>          <span>Twycross</span><br>          <span>Atherstone</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">CV9 3PQ</span>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/twycross-house-school-108846" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="111712">
                 <h3>San Giovanni</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -1319,18 +1295,6 @@
 </div>
 
                 <a href="/region-east-midlands/whitemoors-antique-centre-113929" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="114017">
-                <h3>Twycross Pre-prep School</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Twycross Pre-Prep School</span><br>          <span>The Hollies</span><br>          <span>3 Sheepy Road</span><br>          <span>Twycross</span><br>        <span itemprop="postalCode">CV9 3PQ</span>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/twycross-pre-prep-school-114017" class="details-link">
                   More
                 </a>
               </div>
@@ -4296,18 +4260,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1108798">
-                <h3>The Lancaster Arms</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Station Road</span><br>          <span>Desford</span><br>          <span>Leicester</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE9 9FP</span>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/the-lancaster-arms-1108798" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1111548">
                 <h3>The Dorothy Goodman School</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -5113,14 +5065,14 @@
                 </a>
               </div>
 <hr>              <div class="establishment" data-establishment-id="1354854">
-                <h3>Olive Catering Services Limited At VF Distribution</h3>
+                <h3>Olive Catering @ VF Northern Bardon</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
           <span>VF Distribution</span><br>          <span>Unit 2</span><br>          <span>Battleflat Lane</span><br>          <span>Stanton Under Bardon</span><br>        <span itemprop="postalCode">LE67 1FA</span>
   </address>
 </div>
 
-                <a href="/region-east-midlands/olive-catering-services-limited-at-vf-distribution-1354854" class="details-link">
+                <a href="/region-east-midlands/olive-catering-vf-northern-bardon-1354854" class="details-link">
                   More
                 </a>
               </div>
@@ -7463,18 +7415,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1712778">
-                <h3>Bad Boys Burgers Hinckley</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Bubble Boyz Car Wash</span><br>          <span>Watling Street</span><br>          <span>Hinckley</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE10 3ED</span>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/bad-boys-burgers-hinckley-1712778" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1712779">
                 <h3>Poppy Rose Cakes And Bakes</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -8324,18 +8264,6 @@
 </div>
 
                 <a href="/region-east-midlands/no-9-cake-studio-1795730" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1799686">
-                <h3>Clubszone</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>Dove Bank Primary School</span><br>          <span>Bagworth Road</span><br>          <span>Nailstone</span><br>          <span>Nuneaton</span><br>        <span itemprop="postalCode">CV13 0QJ</span>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/clubszone-1799686" class="details-link">
                   More
                 </a>
               </div>
@@ -10019,18 +9947,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1936767">
-                <h3>Velvel Table</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/velvel-table-1936767" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1936768">
                 <h3>LittleMissNellieBakes</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -10112,18 +10028,6 @@
 </div>
 
                 <a href="/region-east-midlands/fp-mccann-cadeby-1941620" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1941622">
-                <h3>Sugar Shack</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/sugar-shack-1941622" class="details-link">
                   More
                 </a>
               </div>
@@ -10899,7 +10803,7 @@
                 <h3>Feva Coffee</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
   <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>86 Hinckley Road</span><br>          <span>Barwell</span><br>          <span>Leicester</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE9 8DJ</span>
+      <div>No address information available</div>
   </address>
 </div>
 
@@ -11303,18 +11207,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="2014499">
-                <h3>Aspire Rise Care</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-east-midlands/aspire-rise-care-2014499" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="2014500">
                 <h3>The Lancaster</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -11408,6 +11300,126 @@
 </div>
 
                 <a href="/region-east-midlands/earl-shilton-cotton-community-centre-2017554" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023075">
+                <h3>The Castle Cafe</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>5 The Borough</span><br>          <span>Hinckley</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE10 1NL</span>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/the-castle-cafe-2023075" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023076">
+                <h3>Blossoming Baking</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/blossoming-baking-2023076" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023077">
+                <h3>Twycross Museum</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/twycross-museum-2023077" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023078">
+                <h3>White Gate Farm</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/white-gate-farm-2023078" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023079">
+                <h3>Bodrum Turkish BBQ</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>28 Station Road</span><br>          <span>Hinckley</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE10 1AW</span>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/bodrum-turkish-bbq-2023079" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023080">
+                <h3>The Candy Market</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/the-candy-market-2023080" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023081">
+                <h3>Kidspace Westfield</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/kidspace-westfield-2023081" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023082">
+                <h3>Kidspace St Peters</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/kidspace-st-peters-2023082" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023083">
+                <h3>Kidspace Richmond</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/kidspace-richmond-2023083" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023084">
+                <h3>Rise And Vine</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>17 - 19 New Buildings</span><br>          <span>Hinckley</span><br>          <span>Leicestershire</span><br>        <span itemprop="postalCode">LE10 1HN</span>
+  </address>
+</div>
+
+                <a href="/region-east-midlands/rise-and-vine-2023084" class="details-link">
                   More
                 </a>
               </div>

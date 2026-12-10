@@ -19,7 +19,7 @@
     
   </script>
   <style>
-    html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
+    @property --motion{syntax:"reduce | no-preference";inherits:true;initial-value:reduce}@property --primary-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --primary-blue-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-blue{syntax:"<color>";inherits:true;initial-value:#f1d}@property --teal{syntax:"<color>";inherits:true;initial-value:#f1d}@property --grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --light-grey{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --hygiene-green-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-white-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-lighter{syntax:"<color>";inherits:true;initial-value:#f1d}@property --near-black-darker{syntax:"<color>";inherits:true;initial-value:#f1d}@property --cta-default{syntax:"<color>";inherits:true;initial-value:#f1d}@property --body-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-nav-background-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-text-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --header-rule-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --background-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --text-highlight-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --input-border{syntax:"<color>";inherits:true;initial-value:#f1d}@property --heading-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-highlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-color-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-background-lowlight{syntax:"<color>";inherits:true;initial-value:#f1d}@property --card-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --card-link-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --box-shadow{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-hover{syntax:"*";inherits:true;initial-value:none}@property --box-shadow-border{syntax:"*";inherits:true;initial-value:1px solid transparent}@property --button-cta-bg{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-bg-hover{syntax:"<color>";inherits:true;initial-value:#f1d}@property --button-cta-color-hover{syntax:"<color>";inherits:true;initial-value:#f1d}html{color-scheme:only light;@media(prefers-color-scheme:dark),(scripting:enabled),(scripting:initial-only){&:not([data-color-scheme=light]){color-scheme:only dark}}}html{--motion:reduce;@media(prefers-reduced-motion:no-preference){&:not([data-motion-preference=reduce]){--motion:no-preference}}&[data-motion-preference=no-preference]{--motion:no-preference}}:root{--primary-blue:#2c4c6b;--primary-blue-highlight:oklch(from var(--primary-blue) 70% c h);--primary-blue-lowlight:oklch(from var(--primary-blue) 20% c h);--light-blue:#f5f7fa;--teal:#3c7b8e;--grey:#687789;--light-grey:#eef2f6;--hygiene-green:#84be00;--hygiene-green-lighter:oklch(from var(--hygiene-green) 95% 15% h);--hygiene-green-darker:oklch(from var(--hygiene-green) 80% c h);--hygiene-green-highlight:color-mix(
     in oklab,
     var(--hygiene-green) 50%,
     #fff 50%
@@ -179,18 +179,6 @@
 </div>
 
                 <a href="/region-west-midlands/cafe-in-the-park-209890" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="209893">
-                <h3>Citrus Hotel</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-      <div>No address information available</div>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/citrus-hotel-209893" class="details-link">
                   More
                 </a>
               </div>
@@ -1103,18 +1091,6 @@
 </div>
 
                 <a href="/region-west-midlands/new-look-210071" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="210072">
-                <h3>Poundland</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span>The Clock Towers Shopping Cent                                                                       5 Manning Walk</span><br>          <span>Rugby</span><br>          <span>Warwickshire</span><br>        <span itemprop="postalCode">CV21 2JT</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/poundland-210072" class="details-link">
                   More
                 </a>
               </div>
@@ -2447,6 +2423,18 @@
 </div>
 
                 <a href="/region-west-midlands/peter-pan-pre-school-and-nursery-210369" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="210370">
+                <h3>Butterflies Childminding Service</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/butterflies-childminding-service-210370" class="details-link">
                   More
                 </a>
               </div>
@@ -4358,6 +4346,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="459886">
+                <h3>Jayne Holmes Childminding</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/jayne-holmes-childminding-459886" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="459890">
                 <h3>Costa</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -4535,6 +4535,18 @@
 </div>
 
                 <a href="/region-west-midlands/rugby-real-bread-628356" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="638718">
+                <h3>Julie Childminding</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/julie-childminding-638718" class="details-link">
                   More
                 </a>
               </div>
@@ -6086,6 +6098,18 @@
                   More
                 </a>
               </div>
+<hr>              <div class="establishment" data-establishment-id="1416456">
+                <h3>Yelafrica Ltd</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/yelafrica-ltd-1416456" class="details-link">
+                  More
+                </a>
+              </div>
 <hr>              <div class="establishment" data-establishment-id="1416458">
                 <h3>McDonalds</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -6347,18 +6371,6 @@
 </div>
 
                 <a href="/region-west-midlands/cadent-gas-ansty-park-catering-1497493" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1497494">
-                <h3>La Dolce Tavola</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span> 6 Castle Street</span><br>          <span>Rugby</span><br>          <span>Warwickshire</span><br>        <span itemprop="postalCode">CV21 2TP</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/la-dolce-tavola-1497494" class="details-link">
                   More
                 </a>
               </div>
@@ -7070,18 +7082,6 @@
                   More
                 </a>
               </div>
-<hr>              <div class="establishment" data-establishment-id="1727107">
-                <h3>The Daily Hub</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span> 12 Blackwood Avenue</span><br>          <span>Bilton</span><br>          <span>Rugby Warwickshire</span><br>        <span itemprop="postalCode">CV22 7ER</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/the-daily-hub-1727107" class="details-link">
-                  More
-                </a>
-              </div>
 <hr>              <div class="establishment" data-establishment-id="1727108">
                 <h3>Urban Essentials</h3>
                 <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
@@ -7583,18 +7583,6 @@
 </div>
 
                 <a href="/region-west-midlands/the-railway-children-1727177" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1727178">
-                <h3>The Bulls Head</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span> 9 Coventry Road</span><br>          <span>Brinklow</span><br>          <span>Warwickshire</span><br>        <span itemprop="postalCode">CV23 0NE</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/the-bulls-head-1727178" class="details-link">
                   More
                 </a>
               </div>
@@ -8243,18 +8231,6 @@
 </div>
 
                 <a href="/region-west-midlands/bf-lunch-club-1785993" class="details-link">
-                  More
-                </a>
-              </div>
-<hr>              <div class="establishment" data-establishment-id="1785994">
-                <h3>Crackerteria</h3>
-                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
-  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-          <span> 15 Market Mall</span><br>          <span>Rugby</span><br>          <span>Warwickshire</span><br>        <span itemprop="postalCode">CV21 2JR</span>
-  </address>
-</div>
-
-                <a href="/region-west-midlands/crackerteria-1785994" class="details-link">
                   More
                 </a>
               </div>
@@ -11159,6 +11135,66 @@
 </div>
 
                 <a href="/region-west-midlands/desi-zaika-2017624" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023330">
+                <h3>Wellingtons (Cawston) Day Nursery Limited</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/wellingtons-cawston-day-nursery-limited-2023330" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023331">
+                <h3>The  Crackerteria</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span> 15 Market Mall</span><br>          <span>Rugby</span><br>          <span>Warwickshire</span><br>        <span itemprop="postalCode">CV21 2JR</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/the-crackerteria-2023331" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023332">
+                <h3>Dil-icious flavors of Ceylon</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+      <div>No address information available</div>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/dil-icious-flavors-of-ceylon-2023332" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023333">
+                <h3>Tavola Rugby LTD</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span> 6 Castle Street</span><br>          <span>Rugby</span><br>          <span>Warwickshire</span><br>        <span itemprop="postalCode">CV21 2TP</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/tavola-rugby-ltd-2023333" class="details-link">
+                  More
+                </a>
+              </div>
+<hr>              <div class="establishment" data-establishment-id="2023334">
+                <h3>Zizou Express Rugby</h3>
+                <div class="component-address-bm1bdvu" data-suffix="bm1bdvu">
+  <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+          <span>195 Railway Terrace</span><br>          <span>Rugby</span><br>        <span itemprop="postalCode">CV21 3HW</span>
+  </address>
+</div>
+
+                <a href="/region-west-midlands/zizou-express-rugby-2023334" class="details-link">
                   More
                 </a>
               </div>
